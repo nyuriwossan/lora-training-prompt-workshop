@@ -85,14 +85,14 @@ test("環境依存の注意語を検出する", () => {
 });
 
 test("採用だけで不足を再集計する", () => {
-  const rows = generatePlan({ categories, total: 6, seed: "adopt" }).rows.map((row, index) => ({ ...row, status: index < 2 ? "adopted" : index < 4 ? "pending" : "rejected" }));
+  const rows = generatePlan({ categories, total: 6, seed: "adopt" }).rows.map((row, index) => ({ ...row, actual:{...row.attributes}, status: index < 2 ? "adopted" : index < 4 ? "pending" : "rejected" }));
   const shortage = calculateShortages(rows, categories);
   assert.equal(shortage.reduce((sum, item) => sum + item.adopted, 0), 2);
   assert.equal(shortage.reduce((sum, item) => sum + item.shortage, 0), 4);
 });
 
 test("不足分生成は続き番号で追加する", () => {
-  const rows = generatePlan({ categories, total: 6, seed: "short" }).rows.map((row, index) => ({ ...row, status: index < 3 ? "adopted" : "rejected" }));
+  const rows = generatePlan({ categories, total: 6, seed: "short" }).rows.map((row, index) => ({ ...row, actual:{...row.attributes}, status: index < 3 ? "adopted" : "rejected" }));
   const extra = generateShortfallRows({ ...state, categories, plan: rows });
   assert.equal(extra[0].number, 7);
   assert.ok(extra.length > 0);
@@ -152,35 +152,35 @@ test("注意語の置換候補は意味データと対で返る", () => {
 });
 
 test("集計対象を採用だけに限定できる", () => {
-  const rows = generatePlan({ categories, total: 6, seed: "status-a" }).rows.map((row, i) => ({ ...row, status: i < 2 ? "adopted" : "generated" }));
+  const rows = generatePlan({ categories, total: 6, seed: "status-a" }).rows.map((row, i) => ({ ...row, actual:{...row.attributes}, status: i < 2 ? "adopted" : "generated" }));
   assert.equal(Object.values(aggregate(rows, categories, "adopted").hairColor).reduce((a, b) => a + b, 0), 2);
 });
 
 test("保留は採用集計へ含めない", () => {
-  const rows = generatePlan({ categories, total: 3, seed: "status-b" }).rows.map((row) => ({ ...row, status: "pending" }));
+  const rows = generatePlan({ categories, total: 3, seed: "status-b" }).rows.map((row) => ({ ...row, actual:{...row.attributes}, status: "pending" }));
   assert.equal(Object.values(aggregate(rows, categories, "adopted").hairColor).reduce((a, b) => a + b, 0), 0);
 });
 
 test("不採用は採用集計へ含めない", () => {
-  const rows = generatePlan({ categories, total: 3, seed: "status-c" }).rows.map((row) => ({ ...row, status: "rejected" }));
+  const rows = generatePlan({ categories, total: 3, seed: "status-c" }).rows.map((row) => ({ ...row, actual:{...row.attributes}, status: "rejected" }));
   assert.equal(Object.values(aggregate(rows, categories, "adopted").hairColor).reduce((a, b) => a + b, 0), 0);
 });
 
 test("不足件数は計画件数から採用件数を引く", () => {
-  const rows = generatePlan({ categories, total: 3, seed: "status-d" }).rows.map((row, index) => ({ ...row, status: index === 0 ? "adopted" : "rejected" }));
+  const rows = generatePlan({ categories, total: 3, seed: "status-d" }).rows.map((row, index) => ({ ...row, actual:{...row.attributes}, status: index === 0 ? "adopted" : "rejected" }));
   assert.equal(calculateShortages(rows, categories).reduce((sum, item) => sum + item.shortage, 0), 2);
 });
 
 test("不足分生成は不足している候補を優先する", () => {
   const rows = generatePlan({ categories, total: 6, seed: "priority" }).rows;
   const target = rows[0].attributes.hairColor;
-  const marked = rows.map((row) => ({ ...row, status: row.attributes.hairColor === target ? "rejected" : "adopted" }));
+  const marked = rows.map((row) => ({ ...row, actual:{...row.attributes}, status: row.attributes.hairColor === target ? "rejected" : "adopted" }));
   const extra = generateShortfallRows({ ...state, categories, plan: marked });
   assert.ok(extra.some((row) => row.attributes.hairColor === target));
 });
 
 test("不足分の追加番号は連番になる", () => {
-  const rows = generatePlan({ categories, total: 6, seed: "sequence" }).rows.map((row) => ({ ...row, status: "rejected" }));
+  const rows = generatePlan({ categories, total: 6, seed: "sequence" }).rows.map((row) => ({ ...row, actual:{...row.attributes}, status: "rejected" }));
   const numbers = generateShortfallRows({ ...state, categories, plan: rows }).map((row) => row.number);
   assert.deepEqual(numbers, Array.from({ length: numbers.length }, (_, index) => 7 + index));
 });
@@ -212,7 +212,7 @@ test("保存データにバージョン情報を含める", () => {
   assert.equal(parseState(serializeState(state)).schemaVersion, SCHEMA_VERSION);
 });
 
-test("均等・主軸・完全ランダムの配分モードを切り替えられる", () => {
+test("均等・主軸と旧ランダム設定からの継続利用", () => {
   const weighted = [{ ...categories[0], choices: categories[0].choices.map((item, index) => ({ ...item, targetPercent: index === 0 ? 90 : 5 })) }];
   const equal = generatePlan({ categories: weighted, total: 12, seed: "modes", constraints: { distributionMode: "equal" } }).rows;
   const axis = generatePlan({ categories: weighted, total: 12, seed: "modes", constraints: { distributionMode: "axis" } }).rows;
@@ -233,10 +233,9 @@ test("最大連続回数を可能な範囲で抑える", () => {
   assert.ok(longest <= 2);
 });
 
-test("解消不能な禁止条件でも有限時間で結果と警告を返す", () => {
+test("解消不能な禁止条件では違反した行を返さず理由を表示する", () => {
   const single = [{ id: "only", label: "固定", enabled: true, choices: [{ ...choices(1)[0], id: "one" }] }, { id: "only2", label: "固定2", enabled: true, choices: [{ ...choices(1)[0], id: "two" }] }];
-  const result = generatePlan({ categories: single, total: 3, seed: "impossible", constraints: { forbiddenPairs: [{ a: "one", b: "two" }] } });
-  assert.equal(result.rows.length, 3); assert.ok(result.warnings.length > 0);
+  assert.throws(() => generatePlan({ categories: single, total: 3, seed: "impossible", constraints: { forbiddenPairs: [{ a: "one", b: "two" }] } }), /禁止ペア/);
 });
 
 test("必須特徴の欠落を診断する", () => {
