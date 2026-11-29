@@ -2,6 +2,12 @@
 
 LoRAに覚えさせたい特徴と、固定させたくない属性を分け、学習画像セット全体の配分を設計する静的Webアプリです。
 
+## 制作の流れ
+
+初心者モードでは、学習目的・制作環境・枚数・覚えさせたい特徴を選ぶと、髪型・衣装・背景・構図の候補と配分を設計できます。詳細設計モードも同じプロジェクトを使います。画像の選定後はLoRA検証室で同一条件の比較セットを作り、制作記録から公開用の説明文を出力できます。
+
+[改修内容・テスト結果・画面キャプチャ](docs/major-release.md) ／ [6工房の辞書マニフェスト](docs/data-manifest.json)
+
 ## 主な機能
 
 - 最大剰余方式による均等・指定比率配分
@@ -12,7 +18,7 @@ LoRAに覚えさせたい特徴と、固定させたくない属性を分け、�
 - 採用画像だけでの再集計と、不足属性を優先した追加生成
 - 偏り診断、LocalStorage自動保存、JSONバックアップ／復元
 
-画像や入力内容を外部サービスへ送信しません。画像ファイル自体の管理やAI画像解析はMVP対象外です。
+添付した画像は端末内のIndexedDBに保存します。採用診断は手動で確認した画像属性を使います。JSONには画像以外の制作データと画像参照を含みます。
 
 ## ローカル確認
 
@@ -27,8 +33,18 @@ pnpm dev
 
 ```bash
 pnpm test
+pnpm typecheck
 pnpm build
+pnpm exec next build
 ```
+
+ブラウザ回帰試験は、静的出力をHTTP配信した状態でPythonのPlaywrightとChromiumを使用します。
+
+```bash
+WORKSHOP_TEST_URL=http://127.0.0.1:4173/lora-training-prompt-workshop/ python tests/browser_smoke.py
+```
+
+辞書の再取り込みは、マニフェストのSHAに合わせた6リポジトリを同じ親ディレクトリに用意し、Node.js 24で `node scripts/import-catalog.mjs /path/to/checkouts` を実行します。
 
 ## GitHub Pages
 

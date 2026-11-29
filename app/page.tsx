@@ -8,11 +8,11 @@ import {
   serializeState, serializeUserPresets,
 } from "../src/core.mjs";
 import { Landing, Lab, RecordBook, Wizard, rooms, Guide, Variation, Select, EnvironmentFields } from "./studio";
-import {newStudio,formats} from "../src/studio.mjs";
+import {newStudio,formats,applyProfile,profiles,purposeProfiles,purposes} from "../src/studio.mjs";
 import {restore,persist,prepare,listProjects} from "../src/library.mjs";
 import {ImageReview} from "./image-review";
 import {pairedBias} from "../src/review.mjs";
-import { applyPreset, createInitialState, PRESETS } from "../src/presets.mjs";
+import { applyPreset, createInitialState, makeCategories, PRESETS } from "../src/presets.mjs";
 import { FACE_CATEGORY_ORDER, FACE_LORA_TYPES, OBJECTIVES, applyFaceTypeToCategories } from "../src/face-data.mjs";
 
 const STEPS = [
@@ -116,15 +116,22 @@ export default function Home() {
     setState((current: any) => ({ ...current, ...patch, updatedAt: new Date().toISOString() })); }
   function updateEnvironment(key: string, value: any) { patchState({ environment: { ...state.environment, [key]: value }, ...(key==="promptFormat"?{format:value==="natural"?formats[1]:formats[0]}:{}) }); }
   function updateObjective(key: string, value: any) { patchState({ objective: { ...state.objective, [key]: value }, plan: [] }); }
+  function faceRoles(value:string) {
+    if(value==="custom")return state.categories;
+    const classicIds=new Set(makeCategories(value).map((c:any)=>c.id));
+    return applyFaceTypeToCategories(state.categories,value).map((c:any)=>classicIds.has(c.id)?c:{...c,mode:"disabled",enabled:false});
+  }
   function selectObjective(value: string) {
+    const index=purposes.indexOf(value);
+    if(index>=0){patchState({...applyProfile(state,profiles[purposeProfiles[index]],value),plan:[]});return;}
     patchState({
       objective: { ...state.objective, primary: value },
-      categories: value === "顔LoRA" ? applyFaceTypeToCategories(state.categories, state.faceLoraType || "general") : state.categories,
+      categories: value === "顔LoRA" ? faceRoles(state.faceLoraType || "general") : state.categories,
       plan: [],
     });
   }
   function updateFaceLoraType(value: string) {
-    patchState({ faceLoraType: value, categories: applyFaceTypeToCategories(state.categories, value), plan: [] });
+    patchState({ faceLoraType: value, categories: faceRoles(value), plan: [] });
   }
   function flash(message: string) { setToast(message); window.setTimeout(() => setToast(""), 2600); }
   function goTo(step: number) { if(room===1 && wizard===7 && step<6)setWizard(5);patchState({ activeStep: Math.max(1, Math.min(8, step)) }); window.scrollTo({ top: 0, behavior: "smooth" }); }
@@ -352,7 +359,7 @@ export default function Home() {
     </>,
     2: <>
       <SectionTitle eyebrow="STEP 2 / PURPOSE" title="LoRAの役割を一つに絞る" description="主目的は一つ。副目的は必要な場合だけ選び、常に同時に学習させる特徴を増やしすぎないようにします。" />
-      <Field label="主目的"><div className="choice-grid">{OBJECTIVES.map((item: string) => <button type="button" key={item} className={`choice-tile ${state.objective.primary === item ? "selected" : ""}`} aria-pressed={state.objective.primary === item} onClick={() => selectObjective(item)}><span>{item}</span><small>{item === "顔LoRA" ? "顔立ちと人物特徴" : item === "絵柄／塗りLoRA" ? "描画表現と線・色" : "学習対象として設定"}</small></button>)}</div></Field>
+      <Field label="主目的"><div className="choice-grid">{[...purposes,...OBJECTIVES].map((item: string) => <button type="button" key={item} className={`choice-tile ${state.objective.primary === item ? "selected" : ""}`} aria-pressed={state.objective.primary === item} onClick={() => selectObjective(item)}><span>{item}</span><small>{item === "顔LoRA" ? "顔立ちと人物特徴" : item === "絵柄／塗りLoRA" ? "描画表現と線・色" : "学習対象として設定"}</small></button>)}</div></Field>
       {isFaceMode && <section className="panel face-type-panel"><span className="mini-label">FACE LORA MODE</span><h3>顔LoRAの種類</h3><p>選択すると、各属性の「固定／分散／使用しない」の初期値が切り替わります。あとから個別に変更できます。</p><div className="face-type-grid">{FACE_LORA_TYPES.map(([value, label]: string[]) => <button type="button" key={value} className={state.faceLoraType === value ? "selected" : ""} aria-pressed={state.faceLoraType === value} onClick={() => updateFaceLoraType(value)}><strong>{label}</strong><small>{value === "fixed-character" ? "髪色・基本髪型・目色を固定" : value === "style-blend" ? "外見を広く分散し顔立ちを学習対象へ" : value === "general" ? "外見・角度・構図を広く分散" : "現在の役割設定を維持"}</small></button>)}</div></section>}
       <div className="form-grid top-gap"><Field label="副目的（任意）"><select value={state.objective.secondary} onChange={(e) => updateObjective("secondary", e.target.value)}><option value="">設定しない</option>{OBJECTIVES.filter((item) => item !== state.objective.primary).map((item) => <option key={item}>{item}</option>)}</select></Field><Field label="生成予定本数" hint="MVPでは1〜200件"><input type="number" min="1" max="200" value={state.objective.count} onChange={(e) => updateObjective("count", Math.max(1, Math.min(200, Number(e.target.value))))} /></Field></div>
       {(state.objective.primary === "複合タイプ" || state.objective.secondary) && <Notice tone="warning">複数の特徴が常に同時に存在すると、それぞれを個別に制御できず、一まとまりの特徴として学習される可能性があります。</Notice>}
