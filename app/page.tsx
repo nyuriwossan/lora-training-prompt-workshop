@@ -7,6 +7,7 @@ import {
   parseUserPresets, replaceRowPreservingDistribution, runDiagnostics,
   serializeState, serializeUserPresets,
 } from "../src/core.mjs";
+import { PromptBody, copyPromptText } from "./prompt-body";
 import { Landing, Lab, RecordBook, Wizard, rooms, Guide, Variation, Select, EnvironmentFields } from "./studio";
 import {newStudio,formats,applyProfile,profiles,purposeProfiles,purposes} from "../src/studio.mjs";
 import {restore,persist,prepare,listProjects} from "../src/library.mjs";
@@ -73,6 +74,7 @@ export default function Home() {
   const [storageReady,setStorageReady]=useState(false);
   function openRoom(next:number){setRoom(next);window.scrollTo(0,0);}
   useEffect(()=>{
+    if (window.location.hash === "#design") setRoom(2);
     try{
       const saved=restore(localStorage);
       setState(saved.state);setProjectId(saved.id);setStorageReady(true);
@@ -247,8 +249,11 @@ export default function Home() {
   }
 
   async function copyText(text: string, success: string) {
-    try { await navigator.clipboard.writeText(text); flash(success); }
-    catch { setError("クリップボードへ書き込めませんでした。ブラウザの権限を確認してください。"); }
+    await copyPromptText(
+      text,
+      () => flash(success),
+      () => setError("クリップボードへ書き込めませんでした。ブラウザの権限を確認してください。"),
+    );
   }
   function bulkText() {
     const separator = bulkFormat.separator === "rule" ? "\n\n---\n\n" : bulkFormat.separator === "line" ? "\n" : "\n\n";
@@ -531,11 +536,11 @@ function PromptCard({ row, state, choices, onCopy, onStatus, onPatch, onReplace 
       <div className="card-actions"><button type="button" className="icon-button" aria-label={row.locked ? "固定を解除" : "カードを固定"} aria-pressed={row.locked} onClick={() => onPatch(row.id, { locked: !row.locked })}>{row.locked ? "◆" : "◇"}</button><button type="button" className="button subtle" disabled={row.locked} onClick={() => onReplace(row.id)}>配分を保って差し替え</button></div>
     </header>
     <ImageReview row={row} state={state} choices={choices} onPatch={onPatch} onReplace={onReplace}/>
-    <div className="prompt-block">
-      <div><span>Prompt</span>{built.sensitive.length > 0 && <b className="sensitive-badge">注意語 {built.sensitive.length}</b>}</div>
-      <code>{built.prompt}</code>
-      <button type="button" className="button copy" onClick={() => onCopy(built.prompt, `No.${String(row.number).padStart(2, "0")}のプロンプトをコピーしました`)}>プロンプトをコピー</button>
-    </div>
+    <PromptBody
+      text={built.prompt}
+      badge={built.sensitive.length > 0 && <b className="sensitive-badge">注意語 {built.sensitive.length}</b>}
+      onCopy={() => onCopy(built.prompt, `No.${String(row.number).padStart(2, "0")}のプロンプトをコピーしました`)}
+    />
     {built.negative && <div className="negative-block"><span>Negative prompt</span><code>{built.negative}</code><button type="button" className="button subtle" onClick={() => onCopy(built.negative, `No.${String(row.number).padStart(2, "0")}のネガティブをコピーしました`)}>ネガティブをコピー</button></div>}
     {built.caption && <div className="caption-block"><span>学習キャプション</span><code>{built.caption}</code><button type="button" className="button subtle" onClick={() => onCopy(built.caption, `No.${String(row.number).padStart(2, "0")}のキャプションをコピーしました`)}>キャプションをコピー</button></div>}
     {built.sensitive.length > 0 && <div className="sensitive-list">{built.sensitive.map((item: any) => <span key={item.term}><b>{item.term}</b> → {item.replacement}</span>)}</div>}

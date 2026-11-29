@@ -1,11 +1,13 @@
 import type { Metadata } from "next";
 import "./globals.css";
 
+const iconPath = `${process.env.NEXT_PUBLIC_WORKSHOP_BASE_PATH || ""}/favicon.svg`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://nyuriwossan.github.io/lora-training-prompt-workshop"),
   title: "LoRA学習プロンプト工房",
   description: "LoRAに覚えさせたい特徴と固定させたくない特徴を分け、学習画像セット全体の偏りを制御する設計ツール。",
-  icons: { icon: "/favicon.svg", shortcut: "/favicon.svg" },
+  icons: { icon: iconPath, shortcut: iconPath },
   openGraph: {
     title: "LoRA学習プロンプト工房",
     description: "偏りを防ぐ学習データ設計ツール",

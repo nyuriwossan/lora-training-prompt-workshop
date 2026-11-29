@@ -60,6 +60,7 @@ export function Landing({ open }: any) {
           <button className="button primary" onClick={() => open(1)}>
             初心者モードで始める　→
           </button>
+          <a className="button subtle scatter-entry" href="./scatter/">散らしプロンプトメーカー　→</a>
         </div>
         <img
           src="./sketchbook.webp"

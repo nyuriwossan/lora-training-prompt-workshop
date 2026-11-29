@@ -1,0 +1,219 @@
+.scatter-shell,
+.scatter-mast a {
+  max-width: 1200px;
+  margin: auto;
+}
+.scatter-mast {
+  border-bottom: 1px solid var(--line);
+  background: var(--card);
+  padding: 8px max(4vw, 16px);
+}
+.scatter-mast a {
+  display: block;
+  width: fit-content;
+  margin-left: 0;
+  padding: 10px 0;
+  color: var(--teal);
+  font-weight: 700;
+}
+.scatter-shell {
+  padding: clamp(16px, 4vw, 48px);
+}
+.scatter-intro {
+  border-bottom: 2px solid #b6b9a1;
+  padding-bottom: 20px;
+  margin-bottom: 24px;
+}
+.scatter-intro h1,
+.scatter-workbench h2 {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+  color: #294c43;
+}
+.scatter-intro h1 {
+  font-size: clamp(1.65rem, 4vw, 2.8rem);
+  margin-bottom: 10px;
+}
+.scatter-intro p {
+  margin: 0;
+  color: var(--muted);
+}
+.scatter-workbench {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.95fr) minmax(0, 1.1fr);
+  gap: clamp(18px, 4vw, 44px);
+  align-items: start;
+}
+.scatter-controls,
+.scatter-results {
+  min-width: 0;
+}
+.scatter-controls {
+  padding: clamp(16px, 2.5vw, 30px);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin: 0;
+}
+.scatter-control-head,
+.scatter-actions,
+.scatter-preset-row,
+.scatter-chips {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.scatter-control-head,
+.scatter-preset-row {
+  justify-content: space-between;
+}
+.scatter-workbench h2 {
+  font-size: 1.45rem;
+  margin: 0;
+}
+.scatter-results h2 {
+  margin: 10px 0 18px;
+  scroll-margin-top: 14px;
+}
+.scatter-results small {
+  font: 600 0.95rem sans-serif;
+  color: var(--muted);
+}
+.scatter-field {
+  border: 0;
+  padding: 0;
+  margin: 15px 0;
+  min-width: 0;
+}
+.scatter-field legend,
+.scatter-range h3 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+.scatter-chips button,
+.scatter-preset-row button {
+  min-height: 44px;
+  border: 1px solid var(--line-dark);
+  border-radius: 7px;
+  padding: 7px 12px;
+  background: #fffdf8;
+}
+.scatter-chips button[aria-pressed="true"] {
+  background: #245851;
+  border-color: #245851;
+  color: white;
+}
+.scatter-chips button[aria-pressed="true"]::before {
+  content: "";
+  display: inline-block;
+  width: 0.65em;
+  height: 0.35em;
+  border: solid currentColor;
+  border-width: 0 0 2px 2px;
+  transform: rotate(-45deg);
+  margin: 0 0.35em 0.2em 0;
+}
+.scatter-range {
+  padding: 14px;
+  border-left: 3px solid #a5b7a6;
+  background: #f4f4eb;
+  border-radius: 4px;
+}
+.scatter-range .scatter-field {
+  margin: 8px 0;
+}
+.scatter-range h3 {
+  font-size: 1.05rem;
+}
+.scatter-check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  cursor: pointer;
+}
+.scatter-check input {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  accent-color: #245851;
+}
+.scatter-presets {
+  margin: 14px 0;
+}
+.scatter-presets summary,
+.scatter-text-action {
+  cursor: pointer;
+  min-height: 44px;
+  padding: 10px 0;
+  color: #245851;
+}
+.scatter-text-action {
+  text-decoration: underline;
+}
+.scatter-submit {
+  width: 100%;
+  margin-top: 8px;
+}
+.scatter-empty {
+  border: 1px dashed #b8baa7;
+  text-align: center;
+  padding: 35px 15px;
+  border-radius: 8px;
+  background: #eeeee2;
+}
+.scatter-empty span {
+  font-size: 28px;
+  color: var(--teal);
+}
+.scatter-empty p {
+  margin: 6px 0;
+}
+.scatter-cards {
+  display: grid;
+  gap: 12px;
+  margin: 14px 0;
+}
+.scatter-cards .prompt-card {
+  padding: 16px;
+}
+.scatter-cards .prompt-block {
+  padding: 0;
+}
+.scatter-cards code {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.scatter-error {
+  color: var(--red);
+  padding: 10px;
+  border-left: 3px solid var(--red);
+  background: var(--red-soft);
+}
+@media (max-width: 780px) {
+  .scatter-workbench {
+    grid-template-columns: 1fr;
+  }
+  .scatter-intro {
+    margin-bottom: 16px;
+  }
+  .scatter-range {
+    padding: 10px;
+  }
+  .scatter-shell {
+    padding: 16px;
+  }
+  .scatter-page .toast {
+    bottom: 18px;
+  }
+}
+.scatter-markdown pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  max-height: 18rem;
+  overflow: auto;
+  padding: 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+}
