@@ -2469,6 +2469,685 @@
           "western_fantasy",
           "fairy_tale"
         ]
+      },
+      {
+        "key": "track_suit",
+        "labelJa": "トラックスーツ",
+        "promptText": "track suit",
+        "natural": "a zip-up track jacket with matching track pants",
+        "groups": [
+          "top_bottom",
+          "sporty",
+          "casual"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "martial_arts_gi",
+        "labelJa": "武道着",
+        "promptText": "martial arts gi",
+        "natural": "a wrap-front martial arts gi jacket with a cloth belt and loose trousers",
+        "groups": [
+          "top_bottom",
+          "traditional",
+          "sporty"
+        ],
+        "worlds": [
+          "modern",
+          "japanese"
+        ]
+      },
+      {
+        "key": "cycling_kit",
+        "labelJa": "サイクルジャージ＋ビブショーツ",
+        "promptText": "cycling jersey and bib shorts",
+        "natural": "a fitted zip cycling jersey worn with padded bib shorts",
+        "groups": [
+          "top_bottom",
+          "sporty",
+          "fitted"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "ski_race_suit",
+        "labelJa": "スキーレーシングスーツ",
+        "promptText": "ski racing suit",
+        "natural": "a one-piece aerodynamic ski racing suit",
+        "groups": [
+          "uniform",
+          "sporty",
+          "fitted"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "fencing_uniform",
+        "labelJa": "フェンシングウェア",
+        "promptText": "fencing uniform",
+        "natural": "a white fencing jacket with a side closure and fitted fencing breeches",
+        "groups": [
+          "uniform",
+          "sporty",
+          "structured"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "deel",
+        "labelJa": "デール",
+        "promptText": "deel",
+        "natural": "a deel robe with a curved side-fastening front and a wide sash",
+        "groups": [
+          "robe",
+          "traditional"
+        ],
+        "worlds": [
+          "modern",
+          "desert"
+        ]
+      },
+      {
+        "key": "woven_poncho",
+        "labelJa": "織りのポンチョ",
+        "promptText": "woven poncho",
+        "natural": "a woven wool poncho with striped borders and fringe",
+        "groups": [
+          "robe",
+          "traditional",
+          "travel"
+        ],
+        "worlds": [
+          "modern",
+          "desert"
+        ]
+      }
+    ]
+  },
+  "fabric": {
+    "label": "衣装の素材",
+    "choices": [
+      {
+        "key": "flowing_chiffon",
+        "labelJa": "流れるようなシフォン",
+        "promptText": "flowing chiffon",
+        "natural": "lightweight flowing chiffon fabric",
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "silk",
+        "labelJa": "絹",
+        "promptText": "silk",
+        "natural": "smooth lustrous silk",
+        "worlds": [
+          "historical_western",
+          "japanese",
+          "chinese"
+        ]
+      },
+      {
+        "key": "velvet",
+        "labelJa": "ベルベット",
+        "promptText": "velvet",
+        "natural": "deep-pile velvet",
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "lace",
+        "labelJa": "レース",
+        "promptText": "lace",
+        "natural": "delicate floral lace",
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "leather",
+        "labelJa": "革",
+        "promptText": "leather",
+        "natural": "supple tanned leather",
+        "worlds": [
+          "dark_fantasy",
+          "sci_fi",
+          "modern"
+        ]
+      },
+      {
+        "key": "wool",
+        "labelJa": "ウール",
+        "promptText": "wool",
+        "natural": "thick woven wool",
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "linen",
+        "labelJa": "リネン",
+        "promptText": "linen",
+        "natural": "crisp natural linen",
+        "worlds": [
+          "modern",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "organza",
+        "labelJa": "オーガンジー",
+        "promptText": "organza",
+        "natural": "crisp sheer organza",
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "satin",
+        "labelJa": "サテン",
+        "promptText": "satin",
+        "natural": "glossy satin",
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "brocade",
+        "labelJa": "錦・ブロケード",
+        "promptText": "brocade",
+        "natural": "woven brocade with raised patterning",
+        "worlds": [
+          "historical_western",
+          "chinese"
+        ]
+      },
+      {
+        "key": "metallic_thread",
+        "labelJa": "金属糸",
+        "promptText": "metallic thread",
+        "natural": "fine metallic thread",
+        "worlds": [
+          "western_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "crystal_details",
+        "labelJa": "結晶の飾り",
+        "promptText": "crystal details",
+        "natural": "faceted crystal details",
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "plate_armor",
+        "labelJa": "板金鎧",
+        "promptText": "plate armor",
+        "natural": "segmented plate armor",
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "cotton",
+        "labelJa": "コットン",
+        "promptText": "cotton",
+        "natural": "soft woven cotton",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jersey",
+        "labelJa": "ジャージー",
+        "promptText": "jersey fabric",
+        "natural": "soft stretchy jersey fabric",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "denim",
+        "labelJa": "デニム",
+        "promptText": "denim",
+        "natural": "sturdy cotton denim",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "twill",
+        "labelJa": "ツイル",
+        "promptText": "twill fabric",
+        "natural": "diagonal-weave twill fabric",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "fleece",
+        "labelJa": "フリース",
+        "promptText": "fleece",
+        "natural": "soft brushed fleece",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "rib_knit",
+        "labelJa": "リブニット",
+        "promptText": "rib knit",
+        "natural": "fitted rib knit",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "cable_knit",
+        "labelJa": "ケーブルニット",
+        "promptText": "cable knit",
+        "natural": "chunky cable knit",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "cashmere",
+        "labelJa": "カシミア",
+        "promptText": "cashmere",
+        "natural": "fine soft cashmere",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "flannel",
+        "labelJa": "フランネル",
+        "promptText": "flannel",
+        "natural": "brushed soft flannel",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "canvas",
+        "labelJa": "キャンバス",
+        "promptText": "canvas",
+        "natural": "heavy-duty canvas",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "terry_cloth",
+        "labelJa": "タオル地",
+        "promptText": "terry cloth",
+        "natural": "absorbent looped terry cloth",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "nylon",
+        "labelJa": "ナイロン",
+        "promptText": "nylon",
+        "natural": "lightweight technical nylon",
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "polyester",
+        "labelJa": "ポリエステル",
+        "promptText": "polyester fabric",
+        "natural": "smooth polyester fabric",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "spandex",
+        "labelJa": "スパンデックス",
+        "promptText": "spandex",
+        "natural": "high-stretch spandex",
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "mesh",
+        "labelJa": "メッシュ",
+        "promptText": "mesh",
+        "natural": "fine openwork mesh",
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "neoprene",
+        "labelJa": "ネオプレン",
+        "promptText": "neoprene",
+        "natural": "smooth structured neoprene",
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "plush_fabric",
+        "labelJa": "ぬいぐるみ生地",
+        "promptText": "plush fabric",
+        "natural": "thick huggable plush fabric",
+        "worlds": [
+          "modern",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "fuzzy_knit",
+        "labelJa": "ふわふわニット",
+        "promptText": "fuzzy knit",
+        "natural": "soft fuzzy brushed knit",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "boucle",
+        "labelJa": "ブークレ",
+        "promptText": "boucle fabric",
+        "natural": "looped textured boucle fabric",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "faux_fur",
+        "labelJa": "フェイクファー",
+        "promptText": "faux fur",
+        "natural": "plush faux fur",
+        "worlds": [
+          "modern",
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "brushed_fleece",
+        "labelJa": "裏起毛フリース",
+        "promptText": "brushed fleece",
+        "natural": "warm brushed-back fleece",
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "velour",
+        "labelJa": "ベロア",
+        "promptText": "velour",
+        "natural": "soft-pile velour",
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "taffeta",
+        "labelJa": "タフタ",
+        "promptText": "taffeta",
+        "natural": "crisp rustling taffeta",
+        "worlds": [
+          "historical_western"
+        ]
+      },
+      {
+        "key": "crepe",
+        "labelJa": "クレープ",
+        "promptText": "crepe fabric",
+        "natural": "finely crinkled crepe fabric",
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "jacquard",
+        "labelJa": "ジャカード",
+        "promptText": "jacquard",
+        "natural": "woven jacquard with intricate patterning",
+        "worlds": [
+          "historical_western",
+          "chinese"
+        ]
+      },
+      {
+        "key": "tweed",
+        "labelJa": "ツイード",
+        "promptText": "tweed",
+        "natural": "rough woven tweed",
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "suede",
+        "labelJa": "スエード",
+        "promptText": "suede",
+        "natural": "napped soft suede",
+        "worlds": [
+          "modern",
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "muslin",
+        "labelJa": "モスリン",
+        "promptText": "muslin",
+        "natural": "plain lightweight muslin",
+        "worlds": [
+          "historical_western",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "gauze",
+        "labelJa": "ガーゼ",
+        "promptText": "gauze fabric",
+        "natural": "airy translucent gauze fabric",
+        "worlds": [
+          "fairy_tale",
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "chainmail",
+        "labelJa": "鎖帷子",
+        "promptText": "chainmail",
+        "natural": "interlinked chainmail",
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "scale_armor",
+        "labelJa": "鱗札鎧",
+        "promptText": "scale armor",
+        "natural": "overlapping scale armor",
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "polished_metal",
+        "labelJa": "磨かれた金属",
+        "promptText": "polished metal",
+        "natural": "mirror-polished metal plating",
+        "worlds": [
+          "western_fantasy",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "translucent_film",
+        "labelJa": "半透明フィルム",
+        "promptText": "translucent film",
+        "natural": "smooth translucent film material",
+        "worlds": [
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "iridescent_fabric",
+        "labelJa": "玉虫色の生地",
+        "promptText": "iridescent fabric",
+        "natural": "color-shifting iridescent fabric",
+        "worlds": [
+          "sci_fi",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "holographic_fabric",
+        "labelJa": "ホログラム生地",
+        "promptText": "holographic fabric",
+        "natural": "rainbow-sheen holographic fabric",
+        "worlds": [
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "rubberized_fabric",
+        "labelJa": "ラバー加工生地",
+        "promptText": "rubberized fabric",
+        "natural": "matte rubberized technical fabric",
+        "worlds": [
+          "sci_fi",
+          "modern"
+        ]
+      },
+      {
+        "key": "vinyl",
+        "labelJa": "ビニール・エナメル",
+        "promptText": "vinyl",
+        "natural": "high-shine vinyl",
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      }
+    ]
+  },
+  "ornament": {
+    "label": "衣装の装飾量",
+    "choices": [
+      {
+        "key": "minimal",
+        "labelJa": "最小限",
+        "promptText": "minimally decorated",
+        "worlds": []
+      },
+      {
+        "key": "restrained",
+        "labelJa": "控えめ",
+        "promptText": "restrained decoration",
+        "worlds": []
+      },
+      {
+        "key": "decorative",
+        "labelJa": "装飾的",
+        "promptText": "decorated",
+        "worlds": []
+      },
+      {
+        "key": "ornate",
+        "labelJa": "華やか",
+        "promptText": "ornate",
+        "worlds": []
+      },
+      {
+        "key": "lavish",
+        "labelJa": "豪奢",
+        "promptText": "lavishly decorated",
+        "worlds": []
+      },
+      {
+        "key": "maximalist",
+        "labelJa": "最大主義",
+        "promptText": "maximalist ornamentation",
+        "worlds": []
+      }
+    ]
+  },
+  "garmentColor": {
+    "label": "衣装の色",
+    "choices": [
+      {
+        "key": "pure_white",
+        "labelJa": "純白",
+        "promptText": "pure white clothing",
+        "natural": "clothing in pure white"
+      },
+      {
+        "key": "charcoal_gray",
+        "labelJa": "炭墨色",
+        "promptText": "charcoal gray clothing",
+        "natural": "clothing in charcoal gray"
+      },
+      {
+        "key": "burgundy",
+        "labelJa": "葡萄酒色",
+        "promptText": "burgundy clothing",
+        "natural": "clothing in burgundy"
+      },
+      {
+        "key": "sky_blue",
+        "labelJa": "空色",
+        "promptText": "sky blue clothing",
+        "natural": "clothing in sky blue"
+      },
+      {
+        "key": "deep_navy",
+        "labelJa": "濃紺",
+        "promptText": "deep navy clothing",
+        "natural": "clothing in deep navy"
+      },
+      {
+        "key": "sand_beige",
+        "labelJa": "砂色",
+        "promptText": "sand beige clothing",
+        "natural": "clothing in sand beige"
+      },
+      {
+        "key": "olive",
+        "labelJa": "オリーブ",
+        "promptText": "olive green clothing",
+        "natural": "clothing in olive green"
+      },
+      {
+        "key": "khaki",
+        "labelJa": "カーキ",
+        "promptText": "khaki clothing",
+        "natural": "clothing in khaki"
       }
     ]
   },
@@ -4601,6 +5280,94 @@
       }
     ]
   },
+  "eras": {
+    "label": "時代",
+    "choices": [
+      {
+        "key": "contemporary",
+        "labelJa": "現代",
+        "promptText": "contemporary",
+        "natural": "contemporary"
+      },
+      {
+        "key": "ancient",
+        "labelJa": "古代",
+        "promptText": "ancient",
+        "natural": "ancient"
+      },
+      {
+        "key": "medieval",
+        "labelJa": "中世",
+        "promptText": "medieval",
+        "natural": "medieval"
+      },
+      {
+        "key": "victorian",
+        "labelJa": "ヴィクトリア時代",
+        "promptText": "Victorian-era",
+        "natural": "Victorian-era"
+      },
+      {
+        "key": "near_future",
+        "labelJa": "近未来",
+        "promptText": "near-future",
+        "natural": "near-future"
+      },
+      {
+        "key": "far_future",
+        "labelJa": "遠未来",
+        "promptText": "far-future",
+        "natural": "far-future"
+      }
+    ]
+  },
+  "architecture": {
+    "label": "建築様式",
+    "choices": [
+      {
+        "key": "japanese",
+        "labelJa": "和風",
+        "promptText": "Japanese architecture",
+        "natural": "Japanese architecture"
+      },
+      {
+        "key": "gothic",
+        "labelJa": "ゴシック",
+        "promptText": "Gothic architecture",
+        "natural": "Gothic architecture"
+      },
+      {
+        "key": "classical",
+        "labelJa": "クラシカル",
+        "promptText": "classical architecture",
+        "natural": "classical architecture"
+      },
+      {
+        "key": "islamic",
+        "labelJa": "イスラム風",
+        "promptText": "Islamic architecture",
+        "natural": "Islamic architecture"
+      },
+      {
+        "key": "art_deco",
+        "labelJa": "アール・デコ",
+        "promptText": "Art Deco architecture",
+        "natural": "Art Deco architecture"
+      },
+      {
+        "key": "brutalist",
+        "labelJa": "ブルータリズム",
+        "promptText": "Brutalist architecture",
+        "natural": "Brutalist architecture"
+      },
+      {
+        "key": "futuristic",
+        "labelJa": "未来建築",
+        "promptText": "futuristic architecture",
+        "natural": "futuristic architecture"
+      }
+    ]
+  },
   "times": {
     "label": "時間帯",
     "choices": [
@@ -4978,6 +5745,104 @@
         ],
         "worlds": [
           "western_fantasy"
+        ]
+      }
+    ]
+  },
+  "world": {
+    "label": "世界観",
+    "choices": [
+      {
+        "key": "modern",
+        "labelJa": "現代日常",
+        "promptText": "in a contemporary everyday setting",
+        "natural": "in a contemporary everyday setting",
+        "sourceId": "modern",
+        "groups": [
+          "modern"
+        ]
+      },
+      {
+        "key": "japanese",
+        "labelJa": "和風時代劇",
+        "promptText": "feudal japan",
+        "natural": "in feudal-era Japan",
+        "sourceId": "japanese_historical",
+        "groups": [
+          "japan",
+          "historical",
+          "eastern"
+        ]
+      },
+      {
+        "key": "chinese",
+        "labelJa": "中華宮廷",
+        "promptText": "chinese palace",
+        "natural": "in an opulent Chinese-inspired imperial court",
+        "sourceId": "chinese_court",
+        "groups": [
+          "china",
+          "eastern",
+          "historical",
+          "court"
+        ]
+      },
+      {
+        "key": "western_fantasy",
+        "labelJa": "ハイファンタジー",
+        "promptText": "fantasy",
+        "natural": "in a classic high fantasy world",
+        "sourceId": "high_fantasy",
+        "groups": [
+          "western",
+          "fantasy"
+        ]
+      },
+      {
+        "key": "dark_fantasy",
+        "labelJa": "ダークファンタジー",
+        "promptText": "dark fantasy",
+        "natural": "in a grim dark fantasy world",
+        "sourceId": "dark_fantasy",
+        "groups": [
+          "western",
+          "fantasy",
+          "dark"
+        ]
+      },
+      {
+        "key": "historical_western",
+        "labelJa": "近世ヨーロッパ宮廷",
+        "promptText": "baroque",
+        "natural": "in an opulent early-modern European royal court",
+        "sourceId": "european_court",
+        "groups": [
+          "western",
+          "historical",
+          "court"
+        ]
+      },
+      {
+        "key": "desert",
+        "labelJa": "砂漠の王国",
+        "promptText": "desert fantasy",
+        "natural": "in a desert kingdom of palaces and caravans",
+        "sourceId": "desert_fantasy",
+        "groups": [
+          "desert",
+          "fantasy",
+          "historical"
+        ]
+      },
+      {
+        "key": "sci_fi",
+        "labelJa": "近未来SF",
+        "promptText": "science fiction",
+        "natural": "in a sleek near-future science-fiction world",
+        "sourceId": "near_future",
+        "groups": [
+          "sf",
+          "urban"
         ]
       }
     ]

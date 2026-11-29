@@ -64,6 +64,42 @@
     "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
   },
   {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/materials.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "fabric": 50
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/decorations.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "ornament": 6
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/costume-expansion.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "outfit": 7
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/colors.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "garmentColor": 8
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
     "repository": "https://github.com/nyuriwossan/pose-composition-workshop",
     "file": "data/camera.js",
     "sha": "5cd105333444d0a85d59d23dcf815d5c3d992f44",
@@ -116,6 +152,8 @@
     "sha": "14257664e79bf8082044ffc0efaf43da09beafa6",
     "counts": {
       "background": 6,
+      "eras": 6,
+      "architecture": 7,
       "times": 6,
       "seasons": 4,
       "weather": 5,
@@ -131,6 +169,15 @@
     "sha": "0f1494bbe60f6088b4951280dbb742e1086c031a",
     "counts": {
       "action": 8
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/bishounen-prompt-gacha",
+    "file": "src/data/worlds.ts",
+    "sha": "0f1494bbe60f6088b4951280dbb742e1086c031a",
+    "counts": {
+      "world": 8
     },
     "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
   }
