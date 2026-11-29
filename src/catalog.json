@@ -1,0 +1,4985 @@
+{
+  "genderPresentation": {
+    "label": "性別表現",
+    "choices": [
+      {
+        "key": "feminine",
+        "labelJa": "女性的",
+        "promptText": "feminine appearance"
+      },
+      {
+        "key": "masculine",
+        "labelJa": "男性的",
+        "promptText": "masculine appearance"
+      },
+      {
+        "key": "androgynous",
+        "labelJa": "中性的",
+        "promptText": "androgynous appearance"
+      },
+      {
+        "key": "boyish",
+        "labelJa": "少年らしい",
+        "promptText": "boyish appearance"
+      },
+      {
+        "key": "girlish",
+        "labelJa": "少女らしい",
+        "promptText": "girlish appearance"
+      }
+    ]
+  },
+  "ageImpression": {
+    "label": "年齢印象",
+    "choices": [
+      {
+        "key": "child",
+        "labelJa": "子ども",
+        "promptText": "child"
+      },
+      {
+        "key": "early_teen",
+        "labelJa": "十代前半",
+        "promptText": "early teen"
+      },
+      {
+        "key": "late_teen",
+        "labelJa": "十代後半",
+        "promptText": "late teen"
+      },
+      {
+        "key": "young_adult",
+        "labelJa": "若い成人",
+        "promptText": "young person"
+      },
+      {
+        "key": "adult",
+        "labelJa": "成人",
+        "promptText": "grown person"
+      },
+      {
+        "key": "mature",
+        "labelJa": "落ち着いた成人",
+        "promptText": "mature person"
+      }
+    ]
+  },
+  "faceShape": {
+    "label": "顔型",
+    "choices": [
+      {
+        "key": "oval",
+        "labelJa": "卵型",
+        "promptText": "oval face"
+      },
+      {
+        "key": "round",
+        "labelJa": "丸顔",
+        "promptText": "round face"
+      },
+      {
+        "key": "long",
+        "labelJa": "面長",
+        "promptText": "long face"
+      },
+      {
+        "key": "square",
+        "labelJa": "四角い顔",
+        "promptText": "square face"
+      },
+      {
+        "key": "heart",
+        "labelJa": "ハート型",
+        "promptText": "heart-shaped face"
+      },
+      {
+        "key": "inverted_triangle",
+        "labelJa": "逆三角形",
+        "promptText": "inverted triangular face"
+      },
+      {
+        "key": "diamond",
+        "labelJa": "ひし形",
+        "promptText": "diamond-shaped face"
+      }
+    ]
+  },
+  "eyeShape": {
+    "label": "目の基本形",
+    "choices": [
+      {
+        "key": "round",
+        "labelJa": "丸い目",
+        "promptText": "round eyes"
+      },
+      {
+        "key": "almond",
+        "labelJa": "アーモンド型の目",
+        "promptText": "almond-shaped eyes"
+      },
+      {
+        "key": "narrow",
+        "labelJa": "細い目",
+        "promptText": "narrow eyes"
+      },
+      {
+        "key": "upturned",
+        "labelJa": "つり目",
+        "promptText": "upturned eyes"
+      },
+      {
+        "key": "downturned",
+        "labelJa": "たれ目",
+        "promptText": "downturned eyes"
+      },
+      {
+        "key": "half_lidded",
+        "labelJa": "半目がち",
+        "promptText": "half-lidded eyes"
+      },
+      {
+        "key": "monolid",
+        "labelJa": "一重らしい目元",
+        "promptText": "monolid eyes"
+      }
+    ]
+  },
+  "skinTone": {
+    "label": "肌色",
+    "choices": [
+      {
+        "key": "porcelain",
+        "labelJa": "とても明るい肌",
+        "promptText": "porcelain skin"
+      },
+      {
+        "key": "fair",
+        "labelJa": "明るい肌",
+        "promptText": "fair skin"
+      },
+      {
+        "key": "light",
+        "labelJa": "淡い肌色",
+        "promptText": "light skin"
+      },
+      {
+        "key": "light_beige",
+        "labelJa": "明るいベージュ肌",
+        "promptText": "light beige skin"
+      },
+      {
+        "key": "beige",
+        "labelJa": "ベージュ肌",
+        "promptText": "beige skin"
+      },
+      {
+        "key": "olive",
+        "labelJa": "オリーブ肌",
+        "promptText": "olive skin"
+      },
+      {
+        "key": "tan",
+        "labelJa": "小麦色の肌",
+        "promptText": "tan skin"
+      },
+      {
+        "key": "brown",
+        "labelJa": "褐色肌",
+        "promptText": "brown skin"
+      },
+      {
+        "key": "deep_brown",
+        "labelJa": "濃い褐色肌",
+        "promptText": "deep brown skin"
+      },
+      {
+        "key": "dark",
+        "labelJa": "深い肌色",
+        "promptText": "dark skin"
+      },
+      {
+        "key": "ebony",
+        "labelJa": "黒檀色の肌",
+        "promptText": "ebony skin"
+      },
+      {
+        "key": "rosy_fair",
+        "labelJa": "赤みのある明るい肌",
+        "promptText": "rosy fair skin"
+      }
+    ]
+  },
+  "hairLength": {
+    "label": "髪の長さ",
+    "choices": [
+      {
+        "key": "buzz",
+        "labelJa": "ごく短い髪",
+        "promptText": "buzz cut length hair"
+      },
+      {
+        "key": "very_short",
+        "labelJa": "ベリーショート",
+        "promptText": "very short hair"
+      },
+      {
+        "key": "short",
+        "labelJa": "短髪",
+        "promptText": "short hair"
+      },
+      {
+        "key": "chin",
+        "labelJa": "顎までの髪",
+        "promptText": "chin-length hair"
+      },
+      {
+        "key": "shoulder",
+        "labelJa": "肩までの髪",
+        "promptText": "shoulder-length hair"
+      },
+      {
+        "key": "medium",
+        "labelJa": "胸上までの髪",
+        "promptText": "medium-length hair"
+      },
+      {
+        "key": "long",
+        "labelJa": "腰までの長髪",
+        "promptText": "waist-length hair"
+      },
+      {
+        "key": "very_long",
+        "labelJa": "腰より長い髪",
+        "promptText": "very long hair"
+      }
+    ]
+  },
+  "bangs": {
+    "label": "前髪",
+    "choices": [
+      {
+        "key": "none",
+        "labelJa": "前髪なし",
+        "promptText": "no bangs"
+      },
+      {
+        "key": "short",
+        "labelJa": "短い前髪",
+        "promptText": "short bangs"
+      },
+      {
+        "key": "straight",
+        "labelJa": "ぱっつん前髪",
+        "promptText": "blunt bangs"
+      },
+      {
+        "key": "wispy",
+        "labelJa": "薄い前髪",
+        "promptText": "wispy bangs"
+      },
+      {
+        "key": "long",
+        "labelJa": "長い前髪",
+        "promptText": "long bangs"
+      },
+      {
+        "key": "curtain",
+        "labelJa": "カーテンバング",
+        "promptText": "curtain bangs"
+      },
+      {
+        "key": "side_swept",
+        "labelJa": "流し前髪",
+        "promptText": "side-swept bangs"
+      },
+      {
+        "key": "split",
+        "labelJa": "分けた前髪",
+        "promptText": "split bangs"
+      },
+      {
+        "key": "eye_covering",
+        "labelJa": "目にかかる前髪",
+        "promptText": "eye-covering bangs"
+      },
+      {
+        "key": "one_eye",
+        "labelJa": "片目を隠す前髪",
+        "promptText": "bangs covering one eye"
+      },
+      {
+        "key": "asymmetrical",
+        "labelJa": "左右非対称の前髪",
+        "promptText": "asymmetrical bangs"
+      }
+    ]
+  },
+  "parting": {
+    "label": "分け目",
+    "choices": [
+      {
+        "key": "center",
+        "labelJa": "センターパート",
+        "promptText": "center-parted hair"
+      },
+      {
+        "key": "left",
+        "labelJa": "左分け",
+        "promptText": "left-parted hair"
+      },
+      {
+        "key": "right",
+        "labelJa": "右分け",
+        "promptText": "right-parted hair"
+      },
+      {
+        "key": "none",
+        "labelJa": "分け目を見せない",
+        "promptText": "no visible hair part"
+      }
+    ]
+  },
+  "sideHair": {
+    "label": "サイドの髪",
+    "choices": [
+      {
+        "key": "tucked",
+        "labelJa": "耳かけ",
+        "promptText": "hair tucked behind the ears"
+      },
+      {
+        "key": "face_framing",
+        "labelJa": "顔周りの毛束",
+        "promptText": "face-framing strands"
+      },
+      {
+        "key": "long_sidelocks",
+        "labelJa": "長い横髪",
+        "promptText": "long sidelocks"
+      },
+      {
+        "key": "short_sidelocks",
+        "labelJa": "短い横髪",
+        "promptText": "short sidelocks"
+      },
+      {
+        "key": "layered_sides",
+        "labelJa": "段のあるサイド",
+        "promptText": "layered side hair"
+      },
+      {
+        "key": "shaved_side",
+        "labelJa": "刈り上げたサイド",
+        "promptText": "shaved sides"
+      }
+    ]
+  },
+  "nape": {
+    "label": "襟足",
+    "choices": [
+      {
+        "key": "clean",
+        "labelJa": "短く整えた襟足",
+        "promptText": "clean short nape"
+      },
+      {
+        "key": "tapered",
+        "labelJa": "先細りの襟足",
+        "promptText": "tapered nape"
+      },
+      {
+        "key": "long",
+        "labelJa": "長い襟足",
+        "promptText": "long nape hair"
+      },
+      {
+        "key": "shaved",
+        "labelJa": "刈り上げた襟足",
+        "promptText": "shaved nape"
+      },
+      {
+        "key": "layered",
+        "labelJa": "段のある襟足",
+        "promptText": "layered nape hair"
+      }
+    ]
+  },
+  "baseCut": {
+    "label": "髪型・カットの基本形",
+    "choices": [
+      {
+        "key": "crop",
+        "labelJa": "クロップ",
+        "promptText": "cropped haircut"
+      },
+      {
+        "key": "pixie",
+        "labelJa": "ピクシーカット",
+        "promptText": "pixie cut"
+      },
+      {
+        "key": "mushroom",
+        "labelJa": "マッシュ",
+        "promptText": "mushroom cut"
+      },
+      {
+        "key": "layered_short",
+        "labelJa": "レイヤーショート",
+        "promptText": "layered short haircut"
+      },
+      {
+        "key": "bob",
+        "labelJa": "ボブ",
+        "promptText": "bob cut"
+      },
+      {
+        "key": "lob",
+        "labelJa": "ロングボブ",
+        "promptText": "long bob"
+      },
+      {
+        "key": "wolf",
+        "labelJa": "ウルフカット",
+        "promptText": "wolf cut"
+      },
+      {
+        "key": "shag",
+        "labelJa": "シャギーカット",
+        "promptText": "shag haircut"
+      },
+      {
+        "key": "straight",
+        "labelJa": "ストレートロング",
+        "promptText": "straight hairstyle"
+      },
+      {
+        "key": "layered_long",
+        "labelJa": "ロングレイヤー",
+        "promptText": "long layered hair"
+      },
+      {
+        "key": "undercut",
+        "labelJa": "アンダーカット",
+        "promptText": "undercut"
+      }
+    ]
+  },
+  "arrangement": {
+    "label": "結び方",
+    "choices": [
+      {
+        "key": "ponytail",
+        "labelJa": "ポニーテール",
+        "promptText": "ponytail"
+      },
+      {
+        "key": "low_ponytail",
+        "labelJa": "低いポニーテール",
+        "promptText": "low ponytail"
+      },
+      {
+        "key": "bun",
+        "labelJa": "まとめ髪",
+        "promptText": "hair bun"
+      },
+      {
+        "key": "braid",
+        "labelJa": "編み髪",
+        "promptText": "braided hairstyle"
+      }
+    ]
+  },
+  "hairTexture": {
+    "label": "髪質",
+    "choices": [
+      {
+        "key": "straight",
+        "labelJa": "直毛",
+        "promptText": "straight hair"
+      },
+      {
+        "key": "soft",
+        "labelJa": "柔らかな髪",
+        "promptText": "soft hair"
+      },
+      {
+        "key": "fine",
+        "labelJa": "細い髪",
+        "promptText": "fine hair"
+      },
+      {
+        "key": "coarse",
+        "labelJa": "硬い髪",
+        "promptText": "coarse hair"
+      },
+      {
+        "key": "wavy",
+        "labelJa": "ゆるいウェーブ",
+        "promptText": "wavy hair"
+      },
+      {
+        "key": "curly",
+        "labelJa": "巻き髪",
+        "promptText": "curly hair"
+      },
+      {
+        "key": "tight_curls",
+        "labelJa": "細かな巻き髪",
+        "promptText": "tight curls"
+      },
+      {
+        "key": "fluffy",
+        "labelJa": "ふわふわした髪",
+        "promptText": "fluffy hair"
+      },
+      {
+        "key": "messy",
+        "labelJa": "無造作な髪",
+        "promptText": "tousled hair"
+      },
+      {
+        "key": "sleek",
+        "labelJa": "なめらかな髪",
+        "promptText": "sleek hair"
+      }
+    ]
+  },
+  "hairColor": {
+    "label": "髪の基本色",
+    "choices": [
+      {
+        "key": "black",
+        "labelJa": "黒髪",
+        "promptText": "black hair"
+      },
+      {
+        "key": "blue_black",
+        "labelJa": "青みの黒髪",
+        "promptText": "blue-black hair"
+      },
+      {
+        "key": "soft_black",
+        "labelJa": "柔らかな黒髪",
+        "promptText": "soft black hair"
+      },
+      {
+        "key": "dark_brown",
+        "labelJa": "濃い茶髪",
+        "promptText": "dark brown hair"
+      },
+      {
+        "key": "brown",
+        "labelJa": "茶髪",
+        "promptText": "brown hair"
+      },
+      {
+        "key": "light_brown",
+        "labelJa": "明るい茶髪",
+        "promptText": "light brown hair"
+      },
+      {
+        "key": "ash_brown",
+        "labelJa": "アッシュブラウン",
+        "promptText": "ash brown hair"
+      },
+      {
+        "key": "chestnut",
+        "labelJa": "栗色の髪",
+        "promptText": "chestnut hair"
+      },
+      {
+        "key": "auburn",
+        "labelJa": "赤褐色の髪",
+        "promptText": "auburn hair"
+      },
+      {
+        "key": "copper",
+        "labelJa": "銅色の髪",
+        "promptText": "copper hair"
+      },
+      {
+        "key": "red",
+        "labelJa": "赤髪",
+        "promptText": "red hair"
+      },
+      {
+        "key": "crimson",
+        "labelJa": "深紅の髪",
+        "promptText": "crimson hair"
+      },
+      {
+        "key": "orange",
+        "labelJa": "橙色の髪",
+        "promptText": "orange hair"
+      },
+      {
+        "key": "gold",
+        "labelJa": "金髪",
+        "promptText": "golden blonde hair"
+      },
+      {
+        "key": "blonde",
+        "labelJa": "ブロンド",
+        "promptText": "blonde hair"
+      },
+      {
+        "key": "platinum",
+        "labelJa": "プラチナブロンド",
+        "promptText": "platinum blonde hair"
+      },
+      {
+        "key": "white",
+        "labelJa": "白髪",
+        "promptText": "white hair"
+      },
+      {
+        "key": "silver",
+        "labelJa": "銀髪",
+        "promptText": "silver hair"
+      },
+      {
+        "key": "gray",
+        "labelJa": "灰色の髪",
+        "promptText": "gray hair"
+      },
+      {
+        "key": "navy",
+        "labelJa": "紺色の髪",
+        "promptText": "navy blue hair"
+      },
+      {
+        "key": "blue",
+        "labelJa": "青髪",
+        "promptText": "blue hair"
+      },
+      {
+        "key": "cyan",
+        "labelJa": "水色の髪",
+        "promptText": "cyan hair"
+      },
+      {
+        "key": "teal",
+        "labelJa": "青緑の髪",
+        "promptText": "teal hair"
+      },
+      {
+        "key": "green",
+        "labelJa": "緑髪",
+        "promptText": "green hair"
+      },
+      {
+        "key": "olive",
+        "labelJa": "オリーブ色の髪",
+        "promptText": "olive hair"
+      },
+      {
+        "key": "purple",
+        "labelJa": "紫髪",
+        "promptText": "purple hair"
+      },
+      {
+        "key": "lavender",
+        "labelJa": "ラベンダー色の髪",
+        "promptText": "lavender hair"
+      },
+      {
+        "key": "pink",
+        "labelJa": "桃色の髪",
+        "promptText": "pink hair"
+      },
+      {
+        "key": "rose",
+        "labelJa": "ローズ色の髪",
+        "promptText": "rose hair"
+      },
+      {
+        "key": "beige",
+        "labelJa": "ベージュの髪",
+        "promptText": "beige hair"
+      }
+    ]
+  },
+  "outfit": {
+    "label": "衣装",
+    "choices": [
+      {
+        "key": "shirt_and_trousers",
+        "labelJa": "シャツ＋トラウザーズ",
+        "promptText": "shirt and trousers",
+        "natural": "a shirt worn with tailored trousers",
+        "groups": [
+          "top_bottom",
+          "plain",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "knit_and_skirt",
+        "labelJa": "ニット＋スカート",
+        "promptText": "knit top and skirt",
+        "natural": "a soft knit top worn with a skirt",
+        "groups": [
+          "top_bottom",
+          "daily",
+          "soft"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "hoodie_and_cargo",
+        "labelJa": "フーディ＋カーゴパンツ",
+        "promptText": "hoodie and cargo pants",
+        "natural": "an oversized hoodie worn with cargo pants",
+        "groups": [
+          "top_bottom",
+          "casual",
+          "street"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "ball_gown",
+        "labelJa": "ボールガウン",
+        "promptText": "ball gown",
+        "natural": "a full-skirted ball gown",
+        "groups": [
+          "dress",
+          "ornate",
+          "formal"
+        ],
+        "worlds": [
+          "historical_western",
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "maid_dress",
+        "labelJa": "メイドドレス",
+        "promptText": "maid dress",
+        "natural": "a maid dress with an apron",
+        "groups": [
+          "dress",
+          "uniform",
+          "frilled"
+        ],
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "slip_dress_outer",
+        "labelJa": "スリップドレス",
+        "promptText": "slip dress",
+        "natural": "a bias-cut slip dress",
+        "groups": [
+          "dress",
+          "plain",
+          "soft",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "royal_uniform",
+        "labelJa": "王族制服",
+        "promptText": "royal uniform",
+        "natural": "a royal ceremonial uniform",
+        "groups": [
+          "uniform",
+          "ornate",
+          "structured",
+          "royal"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "business_suit",
+        "labelJa": "ビジネススーツ",
+        "promptText": "tailored suit",
+        "natural": "a sharply tailored business suit",
+        "groups": [
+          "uniform",
+          "plain",
+          "structured"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "school_uniform",
+        "labelJa": "学生服",
+        "promptText": "school uniform",
+        "natural": "a school uniform",
+        "groups": [
+          "uniform",
+          "daily",
+          "structured"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "mage_robe",
+        "labelJa": "魔術師のローブ",
+        "promptText": "mage robe",
+        "natural": "a long mage robe",
+        "groups": [
+          "robe",
+          "flowing",
+          "arcane"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "long_coat",
+        "labelJa": "ロングコート",
+        "promptText": "long coat",
+        "natural": "a structured long coat",
+        "groups": [
+          "robe",
+          "structured"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "kimono",
+        "labelJa": "着物",
+        "promptText": "kimono",
+        "natural": "a traditional kimono with an obi",
+        "groups": [
+          "wafuku",
+          "traditional",
+          "draped"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "hanfu",
+        "labelJa": "漢服",
+        "promptText": "hanfu",
+        "natural": "a flowing hanfu",
+        "groups": [
+          "chinese",
+          "traditional",
+          "flowing"
+        ],
+        "worlds": [
+          "chinese"
+        ]
+      },
+      {
+        "key": "classic_one_piece",
+        "labelJa": "ワンピース水着",
+        "promptText": "classic one-piece swimsuit",
+        "natural": "a classic one-piece swimsuit",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "bikini",
+        "labelJa": "ビキニ",
+        "promptText": "bikini",
+        "natural": "a two-piece bikini",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "swim_trunks",
+        "labelJa": "サーフトランクス",
+        "promptText": "board shorts",
+        "natural": "board shorts",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "lace_bodysuit",
+        "labelJa": "レースボディスーツ",
+        "promptText": "lace bodysuit",
+        "natural": "a one-piece lace bodysuit",
+        "groups": [
+          "lingerie",
+          "lace",
+          "fitted"
+        ],
+        "worlds": [
+          "modern",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "bra_and_briefs",
+        "labelJa": "ブラ＋ショーツ",
+        "promptText": "bra and briefs",
+        "natural": "a matching bra and briefs set",
+        "groups": [
+          "lingerie",
+          "lace",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "overbust_corset",
+        "labelJa": "オーバーバストコルセット",
+        "promptText": "overbust corset",
+        "natural": "a structured overbust corset",
+        "groups": [
+          "lingerie",
+          "structured",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "gakuran_uniform",
+        "labelJa": "学ラン",
+        "promptText": "gakuran uniform",
+        "natural": "a black stand-collar gakuran school uniform",
+        "groups": [
+          "uniform",
+          "uniform",
+          "structured",
+          "daily"
+        ],
+        "worlds": [
+          "modern",
+          "japanese"
+        ]
+      },
+      {
+        "key": "sailor_school_uniform",
+        "labelJa": "セーラー服",
+        "promptText": "sailor school uniform",
+        "natural": "a sailor-collar school uniform",
+        "groups": [
+          "uniform",
+          "uniform",
+          "daily"
+        ],
+        "worlds": [
+          "modern",
+          "japanese"
+        ]
+      },
+      {
+        "key": "school_blazer_uniform",
+        "labelJa": "ブレザー制服",
+        "promptText": "school blazer uniform",
+        "natural": "a school blazer uniform with a necktie",
+        "groups": [
+          "uniform",
+          "uniform",
+          "structured",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "classic_maid_dress",
+        "labelJa": "クラシックメイド",
+        "promptText": "classic maid dress",
+        "natural": "a long classic maid dress with a full apron",
+        "groups": [
+          "dress",
+          "uniform",
+          "frilled",
+          "classic"
+        ],
+        "worlds": [
+          "historical_western"
+        ]
+      },
+      {
+        "key": "victorian_maid_dress",
+        "labelJa": "ヴィクトリアンメイド",
+        "promptText": "victorian maid dress",
+        "natural": "a floor-length victorian maid dress with a pinafore apron",
+        "groups": [
+          "dress",
+          "uniform",
+          "frilled",
+          "historical"
+        ],
+        "worlds": [
+          "historical_western"
+        ]
+      },
+      {
+        "key": "cafe_maid_outfit",
+        "labelJa": "カフェメイド",
+        "promptText": "cafe maid outfit",
+        "natural": "a short cafe-style maid outfit with a frilled apron",
+        "groups": [
+          "dress",
+          "uniform",
+          "frilled",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "gothic_maid_dress",
+        "labelJa": "ゴシックメイド",
+        "promptText": "gothic maid dress",
+        "natural": "a dark gothic maid dress with lace trim",
+        "groups": [
+          "dress",
+          "uniform",
+          "frilled",
+          "dark"
+        ],
+        "worlds": [
+          "dark_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "simple_tshirt_and_jeans",
+        "labelJa": "Tシャツ＋ジーンズ",
+        "promptText": "t-shirt and jeans",
+        "natural": "a simple t-shirt worn with jeans",
+        "groups": [
+          "top_bottom",
+          "plain",
+          "daily",
+          "casual"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "simple_shirt_and_ankle_pants",
+        "labelJa": "シャツ＋アンクルパンツ",
+        "promptText": "shirt and ankle pants",
+        "natural": "a clean shirt worn with cropped ankle pants",
+        "groups": [
+          "top_bottom",
+          "plain",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "crewneck_knit_and_chinos",
+        "labelJa": "クルーネックニット＋チノパン",
+        "promptText": "crewneck knit and chinos",
+        "natural": "a crewneck knit sweater worn with chinos",
+        "groups": [
+          "top_bottom",
+          "plain",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "cardigan_and_long_skirt",
+        "labelJa": "カーディガン＋ロングスカート",
+        "promptText": "cardigan and long skirt",
+        "natural": "a soft cardigan worn with a long flowing skirt",
+        "groups": [
+          "top_bottom",
+          "soft",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "sweatshirt_and_joggers",
+        "labelJa": "スウェット＋ジョガーパンツ",
+        "promptText": "sweatshirt and joggers",
+        "natural": "a relaxed sweatshirt worn with jogger pants",
+        "groups": [
+          "top_bottom",
+          "casual",
+          "daily",
+          "street"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "rib_knit_and_wide_pants",
+        "labelJa": "リブニット＋ワイドパンツ",
+        "promptText": "rib knit top and wide pants",
+        "natural": "a fitted rib knit top worn with wide-leg pants",
+        "groups": [
+          "top_bottom",
+          "daily",
+          "soft"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "oversized_shirt_and_leggings",
+        "labelJa": "オーバーサイズシャツ＋レギンス",
+        "promptText": "oversized shirt and leggings",
+        "natural": "an oversized shirt worn over leggings",
+        "groups": [
+          "top_bottom",
+          "casual",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "tshirt_dress",
+        "labelJa": "Tシャツワンピース",
+        "promptText": "t-shirt dress",
+        "natural": "a relaxed t-shirt dress",
+        "groups": [
+          "dress",
+          "plain",
+          "daily",
+          "casual"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "blouse_and_tapered_pants",
+        "labelJa": "ブラウス＋テーパードパンツ",
+        "promptText": "blouse and tapered pants",
+        "natural": "a soft blouse worn with tapered pants",
+        "groups": [
+          "top_bottom",
+          "plain",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "pastel_fluffy_loungewear",
+        "labelJa": "パステルふわもこルームウェア",
+        "promptText": "pastel fluffy loungewear",
+        "natural": "a pastel fluffy loungewear set",
+        "groups": [
+          "top_bottom",
+          "soft",
+          "fluffy",
+          "cozy",
+          "dreamy"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "oversized_plush_hoodie_set",
+        "labelJa": "オーバーサイズもこもこパーカーセット",
+        "promptText": "oversized plush hoodie set",
+        "natural": "an oversized plush hoodie set with matching shorts",
+        "groups": [
+          "top_bottom",
+          "soft",
+          "fluffy",
+          "cozy",
+          "casual"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "fuzzy_cardigan_lounge_set",
+        "labelJa": "ふわふわカーディガンセット",
+        "promptText": "fuzzy cardigan lounge set",
+        "natural": "a fuzzy knit cardigan lounge set",
+        "groups": [
+          "top_bottom",
+          "soft",
+          "fluffy",
+          "cozy"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "dreamy_pastel_pajamas",
+        "labelJa": "夢かわパステルパジャマ",
+        "promptText": "dreamy pastel pajamas",
+        "natural": "a dreamy pastel pajama set",
+        "groups": [
+          "top_bottom",
+          "soft",
+          "cozy",
+          "dreamy"
+        ],
+        "worlds": [
+          "modern",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "classic_bunny_suit",
+        "labelJa": "クラシックバニー",
+        "promptText": "classic bunny suit",
+        "natural": "a classic strapless bunny suit with cuffs and a collar",
+        "groups": [
+          "lingerie",
+          "fitted",
+          "stage"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "reverse_bunny_suit",
+        "labelJa": "逆バニー",
+        "promptText": "reverse bunny suit",
+        "natural": "a reverse-cut bunny suit",
+        "groups": [
+          "lingerie",
+          "fitted",
+          "stage"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "open_front_reverse_bunny_suit",
+        "labelJa": "前開き逆バニー",
+        "promptText": "reverse bunny suit with an open front bunnysuit design, rabbit ear hairband and wrist cuffs",
+        "natural": "a reverse bunny suit with an open front bunnysuit design, worn with a rabbit ear hairband and wrist cuffs",
+        "groups": [
+          "lingerie",
+          "fitted",
+          "stage"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "laboratory_coat_outfit",
+        "labelJa": "白衣",
+        "promptText": "laboratory coat outfit",
+        "natural": "a crisp white laboratory coat worn over daily clothes",
+        "groups": [
+          "robe",
+          "work",
+          "plain"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "fictional_police_uniform",
+        "labelJa": "架空の警察官風制服",
+        "promptText": "fictional police-style uniform",
+        "natural": "a fictional police-style uniform with generic badges",
+        "groups": [
+          "uniform",
+          "uniform",
+          "structured",
+          "work"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "mafia_style_suit",
+        "labelJa": "マフィア風スーツ",
+        "promptText": "mafia-style suit",
+        "natural": "a sharply tailored mafia-style pinstripe suit",
+        "groups": [
+          "uniform",
+          "structured",
+          "dark",
+          "formal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "qipao",
+        "labelJa": "旗袍（チャイナドレス）",
+        "promptText": "qipao",
+        "natural": "a fitted qipao with a high collar and side slit",
+        "groups": [
+          "chinese",
+          "traditional",
+          "fitted"
+        ],
+        "worlds": [
+          "chinese",
+          "modern"
+        ]
+      },
+      {
+        "key": "changshan",
+        "labelJa": "長衫",
+        "promptText": "changshan",
+        "natural": "a long changshan robe with knot buttons",
+        "groups": [
+          "chinese",
+          "traditional"
+        ],
+        "worlds": [
+          "chinese"
+        ]
+      },
+      {
+        "key": "modern_chinese_outfit",
+        "labelJa": "現代中華風",
+        "promptText": "modern chinese-style outfit",
+        "natural": "a modernized chinese-style outfit with a mandarin collar",
+        "groups": [
+          "chinese",
+          "modern",
+          "traditional"
+        ],
+        "worlds": [
+          "chinese",
+          "modern"
+        ]
+      },
+      {
+        "key": "tang_style_outfit",
+        "labelJa": "唐風衣装",
+        "promptText": "tang-style outfit",
+        "natural": "a flowing tang-style outfit with wide sleeves",
+        "groups": [
+          "chinese",
+          "traditional",
+          "flowing"
+        ],
+        "worlds": [
+          "chinese"
+        ]
+      },
+      {
+        "key": "nun_habit",
+        "labelJa": "シスター服",
+        "promptText": "nun habit",
+        "natural": "a nun habit with a veil",
+        "groups": [
+          "robe",
+          "sacred",
+          "covered"
+        ],
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "side_cutout_knitwear",
+        "labelJa": "サイドカットアウトニット",
+        "promptText": "side-cutout knitwear",
+        "natural": "a fitted knit top with side cutouts",
+        "groups": [
+          "top_bottom",
+          "fitted",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "open_back_cutout_knitwear",
+        "labelJa": "オープンバックニット",
+        "promptText": "open-back cutout knitwear",
+        "natural": "a knit top with an open-back cutout",
+        "groups": [
+          "top_bottom",
+          "fitted",
+          "modern",
+          "open_back"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "virgin_killer_sweater",
+        "labelJa": "童貞を殺すセーター",
+        "promptText": "virgin killer sweater with a completely open back and a ribbon tie at the nape",
+        "natural": "a fitted virgin killer sweater with a high neckline, a completely open back, and a ribbon tie at the nape",
+        "groups": [
+          "top_bottom",
+          "fitted",
+          "modern",
+          "open_back"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "cocktail_dress",
+        "labelJa": "カクテルドレス",
+        "promptText": "cocktail dress",
+        "natural": "a knee-length cocktail dress",
+        "groups": [
+          "dress",
+          "formal",
+          "party"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "shirt_dress",
+        "labelJa": "シャツワンピース",
+        "promptText": "shirt dress",
+        "natural": "a belted shirt dress",
+        "groups": [
+          "dress",
+          "plain",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "knit_dress",
+        "labelJa": "ニットワンピース",
+        "promptText": "knit dress",
+        "natural": "a soft fitted knit dress",
+        "groups": [
+          "dress",
+          "soft",
+          "daily"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "gothic_dress",
+        "labelJa": "ゴシックドレス",
+        "promptText": "gothic dress",
+        "natural": "a dark gothic dress with lace details",
+        "groups": [
+          "dress",
+          "dark",
+          "ornate"
+        ],
+        "worlds": [
+          "dark_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "lolita_dress",
+        "labelJa": "ロリータドレス",
+        "promptText": "lolita dress",
+        "natural": "a frilled lolita dress with a tiered skirt",
+        "groups": [
+          "dress",
+          "frilled",
+          "ornate"
+        ],
+        "worlds": [
+          "modern",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "idol_stage_outfit",
+        "labelJa": "アイドル衣装",
+        "promptText": "idol stage outfit",
+        "natural": "a sparkling idol stage outfit with a flared skirt",
+        "groups": [
+          "dress",
+          "stage",
+          "sparkling",
+          "ornate"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "stage_magician_outfit",
+        "labelJa": "舞台マジシャン風衣装",
+        "promptText": "stage magician outfit",
+        "natural": "a stage magician outfit with a tailcoat",
+        "groups": [
+          "uniform",
+          "stage",
+          "structured",
+          "classic"
+        ],
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "trench_coat",
+        "labelJa": "トレンチコート",
+        "promptText": "trench coat",
+        "natural": "a belted trench coat",
+        "groups": [
+          "robe",
+          "structured",
+          "classic"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "cape_coat",
+        "labelJa": "ケープコート",
+        "promptText": "cape coat",
+        "natural": "a draped cape coat",
+        "groups": [
+          "robe",
+          "draped",
+          "classic"
+        ],
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "fur_coat",
+        "labelJa": "ファーコート",
+        "promptText": "fur coat",
+        "natural": "a plush faux fur coat",
+        "groups": [
+          "robe",
+          "fluffy",
+          "luxurious"
+        ],
+        "worlds": [
+          "modern",
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "priest_robe",
+        "labelJa": "司祭風ローブ",
+        "promptText": "priest-style robe",
+        "natural": "a long priest-style robe with a high collar",
+        "groups": [
+          "robe",
+          "sacred",
+          "covered"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "traveling_robe",
+        "labelJa": "旅装ローブ",
+        "promptText": "traveling robe",
+        "natural": "a weathered traveling robe with a hood",
+        "groups": [
+          "robe",
+          "functional",
+          "travel"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "adventurer_outfit",
+        "labelJa": "冒険者服",
+        "promptText": "adventurer outfit",
+        "natural": "a practical adventurer outfit with leather accents",
+        "groups": [
+          "top_bottom",
+          "functional",
+          "travel"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "light_combat_outfit",
+        "labelJa": "軽装戦闘服",
+        "promptText": "light combat outfit",
+        "natural": "a light combat outfit built for mobility",
+        "groups": [
+          "top_bottom",
+          "functional",
+          "battle"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "work_coveralls",
+        "labelJa": "作業つなぎ",
+        "promptText": "work coveralls",
+        "natural": "sturdy one-piece work coveralls",
+        "groups": [
+          "top_bottom",
+          "functional",
+          "work"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "yukata",
+        "labelJa": "浴衣",
+        "promptText": "yukata",
+        "natural": "a light cotton yukata with an obi",
+        "groups": [
+          "wafuku",
+          "traditional",
+          "summer"
+        ],
+        "worlds": [
+          "japanese",
+          "modern"
+        ]
+      },
+      {
+        "key": "hakama_outfit",
+        "labelJa": "袴",
+        "promptText": "hakama outfit",
+        "natural": "a kimono top worn with pleated hakama",
+        "groups": [
+          "wafuku",
+          "traditional",
+          "structured"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "modern_kimono_outfit",
+        "labelJa": "現代和装",
+        "promptText": "modern kimono outfit",
+        "natural": "a modernized kimono outfit with contemporary styling",
+        "groups": [
+          "wafuku",
+          "traditional",
+          "modern"
+        ],
+        "worlds": [
+          "japanese",
+          "modern"
+        ]
+      },
+      {
+        "key": "tankini",
+        "labelJa": "タンキニ",
+        "promptText": "tankini",
+        "natural": "a tankini with a tank-style top",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "monokini",
+        "labelJa": "モノキニ",
+        "promptText": "monokini",
+        "natural": "a cutout one-piece monokini",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "competition_swimsuit",
+        "labelJa": "競泳水着",
+        "promptText": "competition swimsuit",
+        "natural": "a streamlined competition swimsuit",
+        "groups": [
+          "swimwear",
+          "swim",
+          "fitted",
+          "sporty"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "rash_guard_set",
+        "labelJa": "ラッシュガードセット",
+        "promptText": "rash guard set",
+        "natural": "a long-sleeved rash guard set",
+        "groups": [
+          "swimwear",
+          "swim",
+          "sporty",
+          "covered"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "swim_dress",
+        "labelJa": "スイムドレス",
+        "promptText": "swim dress",
+        "natural": "a skirted swim dress",
+        "groups": [
+          "swimwear",
+          "swim",
+          "soft"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "high_waisted_bikini",
+        "labelJa": "ハイウエストビキニ",
+        "promptText": "high-waisted bikini",
+        "natural": "a retro high-waisted bikini",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve",
+          "retro"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "swim_briefs",
+        "labelJa": "スイムブリーフ",
+        "promptText": "swim briefs",
+        "natural": "fitted swim briefs",
+        "groups": [
+          "swimwear",
+          "swim",
+          "no_sleeve",
+          "sporty"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "camisole_set",
+        "labelJa": "キャミソールセット",
+        "promptText": "camisole set",
+        "natural": "a silky camisole and shorts set",
+        "groups": [
+          "lingerie",
+          "soft",
+          "no_sleeve"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "chemise",
+        "labelJa": "シュミーズ",
+        "promptText": "chemise",
+        "natural": "a loose-fitting chemise",
+        "groups": [
+          "lingerie",
+          "soft",
+          "plain"
+        ],
+        "worlds": [
+          "modern",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "babydoll",
+        "labelJa": "ベビードール",
+        "promptText": "babydoll",
+        "natural": "a flowing babydoll with a loose hem",
+        "groups": [
+          "lingerie",
+          "soft",
+          "sheer"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "garter_lingerie_set",
+        "labelJa": "ガーター付きセット",
+        "promptText": "garter lingerie set",
+        "natural": "a matching lingerie set with a garter belt",
+        "groups": [
+          "lingerie",
+          "lace",
+          "garter"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "mermaid_tail",
+        "labelJa": "人魚の尾",
+        "promptText": "mermaid tail",
+        "natural": "a mermaid tail outfit",
+        "groups": [
+          "merfolk",
+          "merfolk",
+          "oceanic"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "shell_top_mermaid_set",
+        "labelJa": "貝殻トップの人魚装",
+        "promptText": "shell-top mermaid set",
+        "natural": "a mermaid set with a seashell top",
+        "groups": [
+          "merfolk",
+          "merfolk",
+          "oceanic"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "sea_silk_mermaid_outfit",
+        "labelJa": "海絹の人魚衣装",
+        "promptText": "sea-silk mermaid outfit",
+        "natural": "a mermaid outfit draped in flowing sea silk",
+        "groups": [
+          "merfolk",
+          "merfolk",
+          "oceanic",
+          "flowing"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "hanbok",
+        "labelJa": "韓服（チマチョゴリ）",
+        "promptText": "hanbok",
+        "natural": "a hanbok featuring a short jeogori over a full flowing chima silhouette",
+        "groups": [
+          "top_bottom",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "sari",
+        "labelJa": "サリー",
+        "promptText": "sari",
+        "natural": "a sari featuring continuous wrapped drapery and a sweeping pallu",
+        "groups": [
+          "robe",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "lehenga",
+        "labelJa": "レヘンガ",
+        "promptText": "lehenga",
+        "natural": "a lehenga featuring a fitted choli, expansive skirt, and flowing dupatta",
+        "groups": [
+          "top_bottom",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "belly_dance",
+        "labelJa": "ベリーダンス衣装",
+        "promptText": "belly dance costume",
+        "natural": "a belly dance costume featuring a fitted embellished bodice with fluid hip drapes and a sweeping skirt",
+        "groups": [
+          "dress",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "kaftan",
+        "labelJa": "カフタン",
+        "promptText": "kaftan",
+        "natural": "a kaftan featuring a generous column with broad sleeves and a defined center line",
+        "groups": [
+          "robe",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "ao_dai",
+        "labelJa": "アオザイ",
+        "promptText": "ao dai",
+        "natural": "an ao dai featuring a high-necked fitted tunic with long split panels over flowing trousers",
+        "groups": [
+          "top_bottom",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "flamenco",
+        "labelJa": "フラメンコ衣装",
+        "promptText": "flamenco dress",
+        "natural": "a flamenco dress featuring a fitted torso opening into rhythmic cascading flounces",
+        "groups": [
+          "dress",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "folk",
+        "labelJa": "ヨーロッパ民族衣装",
+        "promptText": "European folk costume",
+        "natural": "a European folk costume featuring a structured folk bodice with layered skirt panels",
+        "groups": [
+          "dress",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "kente",
+        "labelJa": "ケンテ風衣装",
+        "promptText": "kente-inspired attire",
+        "natural": "a kente-inspired attire featuring bold wrapped planes with sculptural asymmetric draping",
+        "groups": [
+          "robe",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "mariachi",
+        "labelJa": "マリアッチ風衣装",
+        "promptText": "mariachi-inspired attire",
+        "natural": "a mariachi-inspired attire featuring a sharply tailored jacket with high-waisted fitted trousers or a sweeping skirt",
+        "groups": [
+          "uniform",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "carnival",
+        "labelJa": "カーニバル衣装",
+        "promptText": "carnival costume",
+        "natural": "a carnival costume featuring a radiant performance silhouette with fan-like back pieces",
+        "groups": [
+          "dress",
+          "traditional",
+          "ornate"
+        ],
+        "worlds": [
+          "historical_western",
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_daily_casual",
+        "labelJa": "デイリーカジュアル",
+        "promptText": "hoodie and cargo pants, linen, sand beige",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_office_business",
+        "labelJa": "オフィス・ビジネス",
+        "promptText": "tailored suit, wool, charcoal gray",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_royalty",
+        "labelJa": "王族・貴族",
+        "promptText": "royal uniform, brocade, pure white",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "preset_maid_butler",
+        "labelJa": "メイド・執事",
+        "promptText": "maid dress, wool, jet black",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "preset_knight",
+        "labelJa": "騎士",
+        "promptText": "royal uniform, plate armor, polished silver",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "preset_mage",
+        "labelJa": "魔術師",
+        "promptText": "mage robe, velvet, royal purple",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "preset_techwear",
+        "labelJa": "テックウェア",
+        "promptText": "hoodie and cargo pants, leather, charcoal gray",
+        "groups": [
+          "preset",
+          "style"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_gakuran_student",
+        "labelJa": "学ラン",
+        "promptText": "gakuran uniform, wool, jet black",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern",
+          "japanese"
+        ]
+      },
+      {
+        "key": "preset_sailor_student",
+        "labelJa": "セーラー服",
+        "promptText": "sailor school uniform, cotton, deep navy",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern",
+          "japanese"
+        ]
+      },
+      {
+        "key": "preset_classic_maid",
+        "labelJa": "クラシックメイド",
+        "promptText": "classic maid dress, cotton, jet black",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "historical_western"
+        ]
+      },
+      {
+        "key": "preset_gothic_maid",
+        "labelJa": "ゴシックメイド",
+        "promptText": "gothic maid dress, velvet, jet black",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "dark_fantasy",
+          "historical_western"
+        ]
+      },
+      {
+        "key": "preset_modern_basic",
+        "labelJa": "現代ベーシック",
+        "promptText": "shirt and ankle pants, cotton, off white",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_dreamy_loungewear",
+        "labelJa": "夢かわルームウェア",
+        "promptText": "pastel fluffy loungewear, fleece, pastel pink",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_classic_bunny",
+        "labelJa": "クラシックバニー",
+        "promptText": "classic bunny suit, satin, jet black",
+        "groups": [
+          "preset",
+          "style"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_reverse_bunny",
+        "labelJa": "前開き逆バニー",
+        "promptText": "reverse bunny suit with an open front bunnysuit design, rabbit ear hairband and wrist cuffs, satin, jet black",
+        "groups": [
+          "preset",
+          "style"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_lab_coat",
+        "labelJa": "白衣",
+        "promptText": "laboratory coat outfit, cotton, pure white",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_fictional_police",
+        "labelJa": "架空の警察官風",
+        "promptText": "fictional police-style uniform, wool, deep navy",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_mafia_suit",
+        "labelJa": "マフィア風",
+        "promptText": "mafia-style suit, wool, jet black",
+        "groups": [
+          "preset",
+          "style"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_qipao_style",
+        "labelJa": "旗袍（チャイナドレス）",
+        "promptText": "qipao, silk, scarlet",
+        "groups": [
+          "preset",
+          "style"
+        ],
+        "worlds": [
+          "chinese",
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_nun_style",
+        "labelJa": "シスター",
+        "promptText": "nun habit, wool, jet black",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "historical_western",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "preset_mermaid",
+        "labelJa": "人魚",
+        "promptText": "mermaid tail, iridescent fabric, turquoise",
+        "groups": [
+          "preset",
+          "story"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      },
+      {
+        "key": "preset_cutout_knit",
+        "labelJa": "童貞を殺すセーター",
+        "promptText": "virgin killer sweater with a completely open back and a ribbon tie at the nape, rib knit, heather gray",
+        "groups": [
+          "preset",
+          "modern"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_battle_worn_combat",
+        "labelJa": "戦闘後の傷んだ衣装",
+        "promptText": "light combat outfit, canvas, charcoal gray",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_rain_soaked_uniform",
+        "labelJa": "雨に濡れた制服",
+        "promptText": "school blazer uniform, wool, deep navy",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "preset_muddy_adventurer",
+        "labelJa": "泥に汚れた冒険者",
+        "promptText": "adventurer outfit, canvas, warm brown",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "preset_well_worn_workwear",
+        "labelJa": "使い込まれた作業着",
+        "promptText": "work coveralls, twill, olive",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "modern",
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "preset_scorched_mage",
+        "labelJa": "焦げた魔法衣装",
+        "promptText": "mage robe, wool, deep crimson",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "dark_fantasy"
+        ]
+      },
+      {
+        "key": "preset_mended_traveler",
+        "labelJa": "補修された旅装",
+        "promptText": "traveling robe, linen, sand beige",
+        "groups": [
+          "preset",
+          "scene"
+        ],
+        "worlds": [
+          "western_fantasy",
+          "fairy_tale"
+        ]
+      }
+    ]
+  },
+  "distance": {
+    "label": "撮影距離",
+    "choices": [
+      {
+        "key": "face_close_up",
+        "labelJa": "顔アップ",
+        "promptText": "face close-up",
+        "natural": "Frame the face in a close-up."
+      },
+      {
+        "key": "headshot",
+        "labelJa": "ヘッドショット",
+        "promptText": "headshot",
+        "natural": "Frame the head and shoulders."
+      },
+      {
+        "key": "bust_shot",
+        "labelJa": "バストショット",
+        "promptText": "bust shot",
+        "natural": "Frame the figure in a bust shot."
+      },
+      {
+        "key": "upper_body",
+        "labelJa": "上半身",
+        "promptText": "upper-body shot",
+        "natural": "Frame the upper body."
+      },
+      {
+        "key": "waist_up",
+        "labelJa": "腰上",
+        "promptText": "waist-up shot",
+        "natural": "Frame the figure from the waist up."
+      },
+      {
+        "key": "knee_up",
+        "labelJa": "膝上",
+        "promptText": "knee-up shot",
+        "natural": "Frame the figure from the knees up."
+      },
+      {
+        "key": "full_body",
+        "labelJa": "全身",
+        "promptText": "full-body shot",
+        "natural": "Show the full body."
+      },
+      {
+        "key": "wide",
+        "labelJa": "引きの全身",
+        "promptText": "wide full-body shot",
+        "natural": "Frame the full figure in a wide shot."
+      }
+    ]
+  },
+  "angle": {
+    "label": "アングル",
+    "choices": [
+      {
+        "key": "eye_level",
+        "labelJa": "目線の高さ",
+        "promptText": "viewed at eye level",
+        "natural": "Use an eye-level viewpoint."
+      },
+      {
+        "key": "slightly_low",
+        "labelJa": "少し低い",
+        "promptText": "viewed from slightly below",
+        "natural": "View the figure from slightly below eye level."
+      },
+      {
+        "key": "low",
+        "labelJa": "低位置",
+        "promptText": "viewed from below",
+        "natural": "View the figure from below."
+      },
+      {
+        "key": "slightly_high",
+        "labelJa": "少し高い",
+        "promptText": "viewed from slightly above",
+        "natural": "View the figure from slightly above eye level."
+      },
+      {
+        "key": "high",
+        "labelJa": "高位置",
+        "promptText": "viewed from above",
+        "natural": "View the figure from above."
+      },
+      {
+        "key": "top_down",
+        "labelJa": "真上寄り",
+        "promptText": "viewed from directly above",
+        "natural": "Use a top-down viewing angle."
+      }
+    ]
+  },
+  "placement": {
+    "label": "画面内配置",
+    "choices": [
+      {
+        "key": "centered",
+        "labelJa": "中央",
+        "promptText": "subject centered in the frame",
+        "natural": "Place the subject at the center of the frame."
+      },
+      {
+        "key": "left_of_center",
+        "labelJa": "中央より少し左",
+        "promptText": "subject placed left of center",
+        "natural": "Place the subject slightly left of center."
+      },
+      {
+        "key": "left",
+        "labelJa": "左側",
+        "promptText": "subject placed on the left side",
+        "natural": "Place the subject on the left side of the frame."
+      },
+      {
+        "key": "right_of_center",
+        "labelJa": "中央より少し右",
+        "promptText": "subject placed right of center",
+        "natural": "Place the subject slightly right of center."
+      },
+      {
+        "key": "right",
+        "labelJa": "右側",
+        "promptText": "subject placed on the right side",
+        "natural": "Place the subject on the right side of the frame."
+      }
+    ]
+  },
+  "gaze": {
+    "label": "視線",
+    "choices": [
+      {
+        "key": "direct",
+        "labelJa": "まっすぐ",
+        "promptText": "with a direct gaze",
+        "natural": "The gaze is direct."
+      },
+      {
+        "key": "slightly_averted",
+        "labelJa": "少し外す",
+        "promptText": "with a slightly averted gaze",
+        "natural": "The gaze is slightly averted."
+      },
+      {
+        "key": "sidelong",
+        "labelJa": "横目",
+        "promptText": "with a sidelong gaze",
+        "natural": "The eyes glance sideways."
+      },
+      {
+        "key": "upward",
+        "labelJa": "上目",
+        "promptText": "with an upward gaze",
+        "natural": "The gaze angles upward."
+      },
+      {
+        "key": "downward",
+        "labelJa": "伏し目",
+        "promptText": "with a downward gaze",
+        "natural": "The gaze angles downward."
+      },
+      {
+        "key": "over_shoulder",
+        "labelJa": "肩越し",
+        "promptText": "with an over-the-shoulder gaze",
+        "natural": "The gaze travels back over the shoulder."
+      }
+    ]
+  },
+  "posture": {
+    "label": "姿勢",
+    "choices": [
+      {
+        "key": "standing",
+        "labelJa": "立つ",
+        "promptText": "standing",
+        "natural": "stands"
+      },
+      {
+        "key": "sitting",
+        "labelJa": "座る",
+        "promptText": "sitting",
+        "natural": "sits"
+      },
+      {
+        "key": "walking",
+        "labelJa": "歩く",
+        "promptText": "walking",
+        "natural": "walks"
+      },
+      {
+        "key": "kneeling",
+        "labelJa": "膝をつく",
+        "promptText": "kneeling",
+        "natural": "kneels"
+      },
+      {
+        "key": "one_knee_kneeling",
+        "labelJa": "片膝をつく",
+        "promptText": "kneeling on one knee",
+        "natural": "kneels on one knee"
+      },
+      {
+        "key": "crouching",
+        "labelJa": "しゃがむ",
+        "promptText": "crouching",
+        "natural": "crouches"
+      },
+      {
+        "key": "squatting",
+        "labelJa": "腰を落としてしゃがむ",
+        "promptText": "in a low squat",
+        "natural": "holds a low squat"
+      },
+      {
+        "key": "reclining",
+        "labelJa": "横たわる",
+        "promptText": "reclining",
+        "natural": "reclines"
+      },
+      {
+        "key": "bridge",
+        "labelJa": "ブリッジ",
+        "promptText": "back bridge",
+        "natural": "holds a back bridge with the torso lifted between the hands and feet"
+      }
+    ]
+  },
+  "background": {
+    "label": "背景",
+    "choices": [
+      {
+        "key": "jpClassroom",
+        "labelJa": "日本の教室",
+        "promptText": "modern Japanese classroom",
+        "natural": "a classroom in a modern Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpAfterSchool",
+        "labelJa": "放課後の教室",
+        "promptText": "empty Japanese classroom after school",
+        "natural": "an empty Japanese classroom after school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpSchoolCorridor",
+        "labelJa": "学校の廊下",
+        "promptText": "Japanese school corridor",
+        "natural": "a corridor in a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpStairwell",
+        "labelJa": "階段の踊り場",
+        "promptText": "Japanese school stairwell landing",
+        "natural": "a stairwell landing in a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpSchoolRoof",
+        "labelJa": "学校の屋上",
+        "promptText": "Japanese school rooftop",
+        "natural": "the rooftop of a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpSchoolLibrary",
+        "labelJa": "学校の図書室",
+        "promptText": "Japanese school library",
+        "natural": "the library of a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpInfirmary",
+        "labelJa": "保健室",
+        "promptText": "Japanese school infirmary",
+        "natural": "the infirmary of a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpShoeLockers",
+        "labelJa": "昇降口・下駄箱",
+        "promptText": "Japanese school entrance with shoe lockers",
+        "natural": "the entrance hall of a Japanese school, lined with shoe lockers",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpSchoolCourtyard",
+        "labelJa": "学校の中庭",
+        "promptText": "Japanese school courtyard",
+        "natural": "a courtyard within a Japanese school",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpGym",
+        "labelJa": "体育館",
+        "promptText": "Japanese school gymnasium",
+        "natural": "a Japanese school gymnasium",
+        "groups": [
+          "school"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpResidentialStreet",
+        "labelJa": "日本の住宅街",
+        "promptText": "quiet Japanese residential street",
+        "natural": "a quiet residential street in Japan",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpAlley",
+        "labelJa": "細い路地",
+        "promptText": "narrow Japanese urban alley",
+        "natural": "a narrow alley in a Japanese city",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpShoppingStreet",
+        "labelJa": "商店街",
+        "promptText": "Japanese shopping street",
+        "natural": "a Japanese shopping street lined with small stores",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpPlatform",
+        "labelJa": "駅のホーム",
+        "promptText": "Japanese railway platform",
+        "natural": "a station platform in Japan",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpTicketGates",
+        "labelJa": "駅の改札",
+        "promptText": "Japanese station ticket gates",
+        "natural": "the ticket gate area of a Japanese train station",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpStationPlaza",
+        "labelJa": "駅前広場",
+        "promptText": "Japanese station plaza",
+        "natural": "the plaza outside a Japanese train station",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpCrosswalk",
+        "labelJa": "横断歩道",
+        "promptText": "Japanese urban crosswalk",
+        "natural": "a crosswalk on a Japanese city street",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpFootbridge",
+        "labelJa": "歩道橋",
+        "promptText": "Japanese pedestrian overpass",
+        "natural": "a pedestrian bridge over a Japanese street",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpStorefront",
+        "labelJa": "コンビニ前",
+        "promptText": "Japanese convenience store exterior",
+        "natural": "the area just outside a Japanese convenience store",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpVendingStreet",
+        "labelJa": "自動販売機のある道",
+        "promptText": "Japanese street with vending machines",
+        "natural": "a Japanese street lined with vending machines",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpPromenade",
+        "labelJa": "川沿いの遊歩道",
+        "promptText": "Japanese riverside promenade",
+        "natural": "a riverside promenade in Japan",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpDowntown",
+        "labelJa": "繁華街",
+        "promptText": "Japanese downtown entertainment district",
+        "natural": "the downtown entertainment district of a Japanese city",
+        "groups": [
+          "streets"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpCafeWindow",
+        "labelJa": "カフェの窓際席",
+        "promptText": "window seat in a Japanese cafe",
+        "natural": "a window seat in a Japanese café",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpFamilyRestaurant",
+        "labelJa": "ファミリーレストラン",
+        "promptText": "Japanese family restaurant interior",
+        "natural": "the dining area of a Japanese family restaurant",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpBookstore",
+        "labelJa": "書店",
+        "promptText": "modern Japanese bookstore",
+        "natural": "a modern Japanese bookstore",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpMall",
+        "labelJa": "ショッピングモール",
+        "promptText": "Japanese shopping mall interior",
+        "natural": "the interior of a Japanese shopping mall",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpCinema",
+        "labelJa": "映画館ロビー",
+        "promptText": "Japanese cinema lobby",
+        "natural": "the lobby of a Japanese cinema",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpAquarium",
+        "labelJa": "水族館",
+        "promptText": "aquarium exhibition hall in Japan",
+        "natural": "an exhibition hall in a Japanese aquarium",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpAmusementPark",
+        "labelJa": "遊園地",
+        "promptText": "Japanese amusement park",
+        "natural": "an amusement park in Japan",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpFerrisWheel",
+        "labelJa": "観覧車の前",
+        "promptText": "plaza beside a Ferris wheel",
+        "natural": "a plaza at the foot of a Ferris wheel in Japan",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpParkBench",
+        "labelJa": "公園のベンチ",
+        "promptText": "bench in a Japanese public park",
+        "natural": "a bench in a Japanese public park",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpBotanicalGarden",
+        "labelJa": "植物園",
+        "promptText": "Japanese botanical garden",
+        "natural": "a botanical garden in Japan",
+        "groups": [
+          "outings"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpApartment",
+        "labelJa": "一人暮らしの部屋",
+        "promptText": "small modern Japanese apartment room",
+        "natural": "a room in a small Japanese apartment for one",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpLivingRoom",
+        "labelJa": "リビング",
+        "promptText": "modern Japanese living room",
+        "natural": "a modern Japanese living room",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpTatami",
+        "labelJa": "和室",
+        "promptText": "Japanese tatami room",
+        "natural": "a traditional Japanese room with tatami flooring",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpGenkan",
+        "labelJa": "玄関",
+        "promptText": "genkan in a Japanese home",
+        "natural": "the genkan, or entryway, of a Japanese home",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpKitchen",
+        "labelJa": "ダイニングキッチン",
+        "promptText": "Japanese kitchen with dining area",
+        "natural": "a modern Japanese kitchen with an adjoining dining area",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpBedroom",
+        "labelJa": "寝室",
+        "promptText": "modern Japanese bedroom",
+        "natural": "a bedroom in a modern Japanese home",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpBalcony",
+        "labelJa": "ベランダ",
+        "promptText": "Japanese apartment balcony",
+        "natural": "the balcony of a Japanese apartment",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpApartmentHall",
+        "labelJa": "マンションの廊下",
+        "promptText": "Japanese apartment building corridor",
+        "natural": "a corridor in a Japanese apartment building",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpSharedRoom",
+        "labelJa": "シェアハウスの共有室",
+        "promptText": "common room in a Japanese shared house",
+        "natural": "the common room of a shared house in Japan",
+        "groups": [
+          "home"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpOffice",
+        "labelJa": "オフィス",
+        "promptText": "modern Japanese office",
+        "natural": "a modern office in Japan",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpMeetingRoom",
+        "labelJa": "会議室",
+        "promptText": "Japanese corporate meeting room",
+        "natural": "a meeting room in a Japanese office",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpElevator",
+        "labelJa": "エレベーター",
+        "promptText": "modern elevator interior",
+        "natural": "the interior of an elevator in a modern Japanese building",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpWaitingRoom",
+        "labelJa": "病院の待合室",
+        "promptText": "Japanese hospital waiting room",
+        "natural": "the waiting room of a Japanese hospital",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpHospitalRoom",
+        "labelJa": "病室",
+        "promptText": "modern Japanese hospital room",
+        "natural": "a patient room in a modern Japanese hospital",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpConvenienceStore",
+        "labelJa": "コンビニ店内",
+        "promptText": "Japanese convenience store interior",
+        "natural": "the interior of a Japanese convenience store",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpHotelLobby",
+        "labelJa": "ホテルのロビー",
+        "promptText": "Japanese city hotel lobby",
+        "natural": "the lobby of a city hotel in Japan",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpPrivateDining",
+        "labelJa": "レストランの個室",
+        "promptText": "private dining room in a Japanese restaurant",
+        "natural": "a private dining room in a Japanese restaurant",
+        "groups": [
+          "work"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpCherryStreet",
+        "labelJa": "桜並木",
+        "promptText": "Japanese street lined with cherry blossoms",
+        "natural": "a Japanese street lined with cherry trees in bloom",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpRainyStreet",
+        "labelJa": "雨の街路",
+        "promptText": "rain-soaked Japanese city street",
+        "natural": "a rain-soaked street in a Japanese city",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpFestivalStalls",
+        "labelJa": "夏祭りの屋台",
+        "promptText": "Japanese summer festival food stalls",
+        "natural": "a row of food stalls at a Japanese summer festival",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpFireworks",
+        "labelJa": "花火大会の河川敷",
+        "promptText": "Japanese riverside fireworks festival",
+        "natural": "a riverbank in Japan during a fireworks festival",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpAutumnAvenue",
+        "labelJa": "紅葉の並木道",
+        "promptText": "Japanese avenue with autumn foliage",
+        "natural": "a tree-lined avenue in Japan filled with autumn foliage",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpWinterLights",
+        "labelJa": "冬のイルミネーション",
+        "promptText": "Japanese street with winter illuminations",
+        "natural": "a Japanese street decorated with winter illuminations",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpShrinePath",
+        "labelJa": "神社の参道",
+        "promptText": "Japanese shrine approach",
+        "natural": "the approach to a Japanese shrine",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpShrineCourt",
+        "labelJa": "神社の境内",
+        "promptText": "Japanese shrine courtyard",
+        "natural": "the courtyard of a Japanese shrine",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpHotSpringTown",
+        "labelJa": "温泉街",
+        "promptText": "Japanese hot spring town street",
+        "natural": "a street in a Japanese hot spring town",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "jpRyokan",
+        "labelJa": "旅館の廊下",
+        "promptText": "traditional Japanese ryokan corridor",
+        "natural": "a corridor inside a traditional Japanese inn",
+        "groups": [
+          "seasonal"
+        ],
+        "worlds": [
+          "modern"
+        ]
+      },
+      {
+        "key": "wfGrandHall",
+        "labelJa": "王城の大広間",
+        "promptText": "grand hall of a fantasy castle",
+        "natural": "the great hall of a royal castle",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfThrone",
+        "labelJa": "玉座の間",
+        "promptText": "medieval fantasy throne room",
+        "natural": "a vaulted throne room in a medieval castle",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfGallery",
+        "labelJa": "王宮の回廊",
+        "promptText": "ornate royal palace corridor",
+        "natural": "an ornate corridor in a royal palace",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfChamber",
+        "labelJa": "王族の私室（西洋王城）",
+        "promptText": "private royal castle chamber",
+        "natural": "a private chamber in the royal wing of a castle",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfBallroom",
+        "labelJa": "舞踏会場",
+        "promptText": "grand fantasy ballroom",
+        "natural": "a grand ballroom with a wide parquet floor",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfTower",
+        "labelJa": "城の塔の階段",
+        "promptText": "spiral staircase inside a castle tower",
+        "natural": "a spiral staircase winding up a castle tower",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfCourtyard",
+        "labelJa": "城の中庭",
+        "promptText": "medieval castle courtyard",
+        "natural": "a courtyard enclosed by medieval castle walls",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfBalcony",
+        "labelJa": "城のバルコニー",
+        "promptText": "royal castle balcony",
+        "natural": "a stone balcony projecting from a royal castle",
+        "groups": [
+          "court"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfCobbles",
+        "labelJa": "中世風の石畳の街",
+        "promptText": "medieval fantasy cobblestone street",
+        "natural": "a cobbled street in a medieval fantasy town",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfSquare",
+        "labelJa": "城下町の広場",
+        "promptText": "medieval castle town square",
+        "natural": "a town square beneath the walls of a castle",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfMarket",
+        "labelJa": "中世風の市場",
+        "promptText": "medieval fantasy marketplace",
+        "natural": "a medieval marketplace lined with wooden stalls",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfBridge",
+        "labelJa": "古い石橋",
+        "promptText": "ancient stone bridge",
+        "natural": "an old stone bridge spanning a river",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfGuild",
+        "labelJa": "冒険者ギルド",
+        "promptText": "fantasy adventurers’ guild hall",
+        "natural": "the timber-framed hall of an adventurers’ guild",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfTavern",
+        "labelJa": "中世風の酒場",
+        "promptText": "medieval fantasy tavern interior",
+        "natural": "the common room of a medieval tavern",
+        "groups": [
+          "town"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfForest",
+        "labelJa": "魔法の森",
+        "promptText": "enchanted fantasy forest",
+        "natural": "an enchanted forest of ancient, twisting trees",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfMeadow",
+        "labelJa": "幻想的な花畑",
+        "promptText": "fantasy wildflower meadow",
+        "natural": "a meadow carpeted with otherworldly wildflowers",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfLake",
+        "labelJa": "霧の湖畔",
+        "promptText": "misty fantasy lakeshore",
+        "natural": "a lakeshore edged with banks of mist",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfRuins",
+        "labelJa": "古代遺跡",
+        "promptText": "ancient fantasy ruins",
+        "natural": "a ruined complex of ancient stone arches",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfPass",
+        "labelJa": "山岳の峠",
+        "promptText": "mountain pass in a fantasy kingdom",
+        "natural": "a narrow pass between the mountains of a fantasy kingdom",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfFalls",
+        "labelJa": "滝のある渓谷",
+        "promptText": "fantasy valley with a waterfall",
+        "natural": "a steep valley with a waterfall spilling over its cliffs",
+        "groups": [
+          "wilds"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfAcademy",
+        "labelJa": "魔法学院",
+        "promptText": "fantasy magic academy",
+        "natural": "an academy of magic with connected towers",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfArchive",
+        "labelJa": "魔導書の書庫",
+        "promptText": "ancient arcane library",
+        "natural": "an ancient library with shelves of spellbooks",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfWorkshop",
+        "labelJa": "錬金術師の工房",
+        "promptText": "alchemist’s workshop",
+        "natural": "an alchemist’s workshop with glass vessels on a workbench",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfAltar",
+        "labelJa": "魔法の祭壇",
+        "promptText": "arcane stone altar",
+        "natural": "a stone altar inscribed with arcane symbols",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfCavern",
+        "labelJa": "水晶洞窟",
+        "promptText": "glowing crystal cavern",
+        "natural": "a cavern lined with luminous crystals",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfObservatory",
+        "labelJa": "魔法学院の天文台",
+        "promptText": "magic academy observatory",
+        "natural": "a domed observatory at an academy of magic",
+        "groups": [
+          "magic"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfCathedral",
+        "labelJa": "荘厳な大聖堂",
+        "promptText": "grand Gothic fantasy cathedral",
+        "natural": "a grand Gothic cathedral with soaring pointed arches",
+        "groups": [
+          "sanctuary"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfCloister",
+        "labelJa": "修道院の回廊",
+        "promptText": "medieval monastery cloister",
+        "natural": "a covered cloister around a monastery garden",
+        "groups": [
+          "sanctuary"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfChapel",
+        "labelJa": "ステンドグラスの礼拝堂",
+        "promptText": "chapel with stained glass windows",
+        "natural": "a small chapel with stained glass windows",
+        "groups": [
+          "sanctuary"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "wfSpring",
+        "labelJa": "聖なる泉",
+        "promptText": "sacred spring in a fantasy sanctuary",
+        "natural": "a sacred spring within a woodland sanctuary",
+        "groups": [
+          "sanctuary"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "dfCourt",
+        "labelJa": "砂漠王宮の中庭",
+        "promptText": "courtyard of a desert fantasy palace",
+        "natural": "a courtyard enclosed by the arcades of a desert palace",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfArcade",
+        "labelJa": "アーチ状の回廊",
+        "promptText": "ornate arched palace corridor",
+        "natural": "a palace corridor framed by a succession of carved arches",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfTiles",
+        "labelJa": "幾何学模様の広間",
+        "promptText": "grand hall with geometric tile patterns",
+        "natural": "a grand hall paved with tiles in geometric patterns",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfGarden",
+        "labelJa": "噴水のある宮殿庭園",
+        "promptText": "palace garden with a central fountain",
+        "natural": "a walled palace garden arranged around a central fountain",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfTerrace",
+        "labelJa": "王宮の屋上テラス",
+        "promptText": "rooftop terrace of a desert palace",
+        "natural": "a broad rooftop terrace on a desert palace",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfChamber",
+        "labelJa": "王族の私室（砂漠王宮）",
+        "promptText": "private chamber in a desert palace",
+        "natural": "a private royal chamber with a carved screen in a desert palace",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfDome",
+        "labelJa": "ドーム天井の大広間",
+        "promptText": "grand palace hall with a domed ceiling",
+        "natural": "a grand palace hall beneath a high dome",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfLattice",
+        "labelJa": "格子窓のある部屋",
+        "promptText": "palace room with ornate lattice windows",
+        "natural": "a palace room with intricately carved lattice windows",
+        "groups": [
+          "palace"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfBazaar",
+        "labelJa": "賑やかなバザール",
+        "promptText": "bustling fantasy desert bazaar",
+        "natural": "a bustling bazaar in a desert city",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfSouk",
+        "labelJa": "スークの路地",
+        "promptText": "narrow alley in a souk",
+        "natural": "a narrow alley between the stalls of a souk",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfSpice",
+        "labelJa": "香辛料店",
+        "promptText": "spice stall in a bazaar",
+        "natural": "a bazaar stall with mounds of spices in shallow baskets",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfTextiles",
+        "labelJa": "織物商の店",
+        "promptText": "textile shop in a desert bazaar",
+        "natural": "a textile shop with bolts of colorful fabric",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfGate",
+        "labelJa": "砂漠都市の城門",
+        "promptText": "monumental gate of a desert city",
+        "natural": "a monumental gate in the walls of a desert city",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfRoof",
+        "labelJa": "砂漠都市の屋上",
+        "promptText": "rooftop overlooking a desert city",
+        "natural": "a flat rooftop above the winding streets of a desert city",
+        "groups": [
+          "bazaar"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfDunes",
+        "labelJa": "広大な砂丘",
+        "promptText": "vast rolling desert dunes",
+        "natural": "a vast expanse of rolling sand dunes",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfOasis",
+        "labelJa": "オアシス",
+        "promptText": "lush oasis surrounded by desert dunes",
+        "natural": "a palm-fringed oasis surrounded by dunes",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfRocks",
+        "labelJa": "砂漠の岩山",
+        "promptText": "rugged desert rock formations",
+        "natural": "a cluster of rugged rock formations rising from the desert",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfRoute",
+        "labelJa": "隊商の通る道",
+        "promptText": "ancient caravan route through the desert",
+        "natural": "an ancient caravan route winding through the desert",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfCamp",
+        "labelJa": "砂漠の野営地",
+        "promptText": "caravan campsite in the desert",
+        "natural": "a caravan campsite with canvas tents in the desert",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfCave",
+        "labelJa": "岩窟の入口",
+        "promptText": "cave entrance in desert cliffs",
+        "natural": "a cave entrance at the base of desert cliffs",
+        "groups": [
+          "journey"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfTemple",
+        "labelJa": "砂漠の古代神殿",
+        "promptText": "ancient temple in a fantasy desert",
+        "natural": "an ancient stone temple rising from the desert sands",
+        "groups": [
+          "mystic"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfLamps",
+        "labelJa": "魔法のランプが並ぶ部屋",
+        "promptText": "chamber filled with enchanted lamps",
+        "natural": "a chamber lined with shelves of enchanted lamps",
+        "groups": [
+          "mystic"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfWaterway",
+        "labelJa": "地下水路の遺跡",
+        "promptText": "ruined underground waterway",
+        "natural": "a ruined underground waterway with stone channels",
+        "groups": [
+          "mystic"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "dfFountain",
+        "labelJa": "青いタイルの神秘的な泉",
+        "promptText": "enchanted fountain with blue mosaic tiles",
+        "natural": "an enchanted fountain lined with blue mosaic tiles",
+        "groups": [
+          "mystic"
+        ],
+        "worlds": [
+          "desert"
+        ]
+      },
+      {
+        "key": "garden",
+        "labelJa": "屋外 · 庭園",
+        "promptText": "flower garden",
+        "natural": "a flower garden",
+        "groups": [
+          "outdoor"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "street",
+        "labelJa": "屋外 · 石畳の道",
+        "promptText": "cobblestone street",
+        "natural": "a cobblestone street",
+        "groups": [
+          "outdoor"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "glass",
+        "labelJa": "室内 · 温室",
+        "promptText": "glass conservatory",
+        "natural": "a glass conservatory",
+        "groups": [
+          "indoor"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "library",
+        "labelJa": "室内 · 書斎",
+        "promptText": "quiet library",
+        "natural": "a quiet library",
+        "groups": [
+          "indoor"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "window",
+        "labelJa": "室内 · 窓辺",
+        "promptText": "tall arched window",
+        "natural": "a room with a tall arched window",
+        "groups": [
+          "indoor"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "forest",
+        "labelJa": "幻想 · 星明かりの森",
+        "promptText": "starlit enchanted forest",
+        "natural": "an enchanted forest lit by stars",
+        "groups": [
+          "fantasy"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "plain",
+        "labelJa": "シンプル · 無地",
+        "promptText": "plain backdrop",
+        "natural": "a plain backdrop",
+        "groups": [
+          "simple"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "space_station",
+        "labelJa": "宇宙ステーション",
+        "promptText": "an orbital space station",
+        "natural": "an orbital space station",
+        "groups": [
+          "space_landscape"
+        ],
+        "worlds": [
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "deep_space",
+        "labelJa": "宇宙",
+        "promptText": "the depths of space",
+        "natural": "the depths of space",
+        "groups": [
+          "cosmic"
+        ],
+        "worlds": [
+          "sci_fi"
+        ]
+      },
+      {
+        "key": "tatami_room",
+        "labelJa": "和室",
+        "promptText": "a traditional Japanese tatami room",
+        "natural": "a traditional Japanese tatami room",
+        "groups": [
+          "japanese_room"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "tea_room",
+        "labelJa": "茶室",
+        "promptText": "a quiet Japanese tea room",
+        "natural": "a quiet Japanese tea room",
+        "groups": [
+          "japanese_room"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "shinto_shrine",
+        "labelJa": "神社",
+        "promptText": "a quiet Shinto shrine",
+        "natural": "a quiet Shinto shrine",
+        "groups": [
+          "japanese_outdoor"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "japanese_garden",
+        "labelJa": "日本庭園",
+        "promptText": "a Japanese garden",
+        "natural": "a Japanese garden",
+        "groups": [
+          "japanese_outdoor"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      }
+    ]
+  },
+  "expression": {
+    "label": "表情",
+    "choices": [
+      {
+        "key": "smile",
+        "labelJa": "喜び · 微笑み",
+        "promptText": "gentle smile",
+        "natural": "a gentle smile",
+        "groups": [
+          "joy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "beam",
+        "labelJa": "喜び · 満面の笑顔",
+        "promptText": "beaming smile",
+        "natural": "a beaming smile",
+        "groups": [
+          "joy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "relief",
+        "labelJa": "喜び · 安堵",
+        "promptText": "relieved expression",
+        "natural": "an expression of relief",
+        "groups": [
+          "joy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "blush",
+        "labelJa": "照れ · 頬を染める",
+        "promptText": "blushing cheeks",
+        "natural": "a shy blush",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "avert",
+        "labelJa": "照れ · 目を逸らす",
+        "promptText": "bashful averted eyes",
+        "natural": "a bashful, averted look",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "wry",
+        "labelJa": "照れ · 困った笑顔",
+        "promptText": "awkward smile",
+        "natural": "an awkward smile",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "bashfulSmile",
+        "labelJa": "恥ずかしそうに微笑む",
+        "promptText": "bashful smile",
+        "natural": "a bashful smile",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "shySmile",
+        "labelJa": "はにかむ",
+        "promptText": "shy smile",
+        "natural": "a small, shy smile",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "deepBlush",
+        "labelJa": "真っ赤になって照れる",
+        "promptText": "deep blush",
+        "natural": "a deep blush spreading across both cheeks",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "hideFace",
+        "labelJa": "顔を手で隠して照れる",
+        "promptText": "covering face in embarrassment",
+        "natural": "a blush partly concealed behind raised hands",
+        "groups": [
+          "shy"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "lower",
+        "labelJa": "悲しみ · 伏し目",
+        "promptText": "downcast eyes",
+        "natural": "a downcast expression",
+        "groups": [
+          "sad"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "teary",
+        "labelJa": "悲しみ · 涙ぐむ",
+        "promptText": "tearful eyes",
+        "natural": "eyes bright with tears",
+        "groups": [
+          "sad"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "cry",
+        "labelJa": "悲しみ · 泣く",
+        "promptText": "crying",
+        "natural": "tears rolling down the cheeks",
+        "groups": [
+          "sad"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "tearsmile",
+        "labelJa": "悲しみ · 泣き笑い",
+        "promptText": "tearful smile",
+        "natural": "a smile through tears",
+        "groups": [
+          "sad"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "glare",
+        "labelJa": "怒り · 睨む",
+        "promptText": "angry glare",
+        "natural": "an angry glare",
+        "groups": [
+          "angry"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "shout",
+        "labelJa": "怒り · 怒鳴る",
+        "promptText": "shouting in anger",
+        "natural": "anger breaking into a shout",
+        "groups": [
+          "angry"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "anger",
+        "labelJa": "怒り · 静かな怒り",
+        "promptText": "restrained anger",
+        "natural": "barely restrained anger",
+        "groups": [
+          "angry"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "wide",
+        "labelJa": "驚き · 目を見開く",
+        "promptText": "wide-open eyes",
+        "natural": "eyes wide with surprise",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "fluster",
+        "labelJa": "驚き · 動揺",
+        "promptText": "flustered expression",
+        "natural": "a flustered expression",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "stun",
+        "labelJa": "驚き · 呆然",
+        "promptText": "stunned expression",
+        "natural": "a stunned expression",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "startled",
+        "labelJa": "不意を突かれて驚く",
+        "promptText": "startled expression",
+        "natural": "a startled expression",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "gasp",
+        "labelJa": "息をのむ",
+        "promptText": "gasping in surprise",
+        "natural": "surprise, with lips parted in a gasp",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "pleasantSurprise",
+        "labelJa": "嬉しい驚き",
+        "promptText": "pleasantly surprised expression",
+        "natural": "a look of delighted surprise",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "disbelief",
+        "labelJa": "信じられない様子",
+        "promptText": "look of disbelief",
+        "natural": "a look of disbelief",
+        "groups": [
+          "surprise"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "perplexed",
+        "labelJa": "困惑する",
+        "promptText": "perplexed expression",
+        "natural": "a perplexed frown",
+        "groups": [
+          "confused"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "puzzled",
+        "labelJa": "戸惑う",
+        "promptText": "puzzled expression",
+        "natural": "a puzzled look",
+        "groups": [
+          "confused"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "uncertain",
+        "labelJa": "どうしていいか分からない",
+        "promptText": "uncertain expression",
+        "natural": "uncertainty about what to do",
+        "groups": [
+          "confused"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "hesitant",
+        "labelJa": "返答に詰まる",
+        "promptText": "hesitant expression",
+        "natural": "hesitation, as if searching for a reply",
+        "groups": [
+          "confused"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "uncomfortable",
+        "labelJa": "気まずそうにする",
+        "promptText": "visibly uncomfortable expression",
+        "natural": "visible discomfort",
+        "groups": [
+          "confused"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "sulking",
+        "labelJa": "いじける",
+        "promptText": "sulking",
+        "natural": "a sulky expression",
+        "groups": [
+          "sulky"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "pout",
+        "labelJa": "拗ねる",
+        "promptText": "pouty expression",
+        "natural": "a petulant pout",
+        "groups": [
+          "sulky"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "puffedCheeks",
+        "labelJa": "頬をふくらませる",
+        "promptText": "puffed cheeks",
+        "natural": "cheeks puffed out in a pout",
+        "groups": [
+          "sulky"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "displeased",
+        "labelJa": "不満そうな顔",
+        "promptText": "displeased expression",
+        "natural": "a look of displeasure",
+        "groups": [
+          "sulky"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "sullen",
+        "labelJa": "むっつり黙り込む",
+        "promptText": "sullen expression",
+        "natural": "sullen silence, with lips pressed together",
+        "groups": [
+          "sulky"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "neutral",
+        "labelJa": "その他 · 無表情",
+        "promptText": "neutral expression",
+        "natural": "a neutral expression",
+        "groups": [
+          "other"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "knowing",
+        "labelJa": "その他 · 余裕の笑み",
+        "promptText": "knowing smile",
+        "natural": "a knowing smile",
+        "groups": [
+          "other"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "taunt",
+        "labelJa": "その他 · 挑発",
+        "promptText": "taunting smile",
+        "natural": "a taunting smile",
+        "groups": [
+          "other"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "wist",
+        "labelJa": "その他 · 切なさ",
+        "promptText": "wistful expression",
+        "natural": "a wistful expression",
+        "groups": [
+          "other"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "tense",
+        "labelJa": "その他 · 緊張",
+        "promptText": "nervous smile",
+        "natural": "a nervous smile",
+        "groups": [
+          "other"
+        ],
+        "worlds": []
+      }
+    ]
+  },
+  "times": {
+    "label": "時間帯",
+    "choices": [
+      {
+        "key": "dawn",
+        "labelJa": "夜明け",
+        "promptText": "at dawn",
+        "natural": "at dawn"
+      },
+      {
+        "key": "morning",
+        "labelJa": "朝",
+        "promptText": "in the morning",
+        "natural": "in the morning"
+      },
+      {
+        "key": "day",
+        "labelJa": "昼",
+        "promptText": "during the day",
+        "natural": "during the day"
+      },
+      {
+        "key": "sunset",
+        "labelJa": "夕方",
+        "promptText": "at sunset",
+        "natural": "at sunset"
+      },
+      {
+        "key": "dusk",
+        "labelJa": "薄暮",
+        "promptText": "at dusk",
+        "natural": "at dusk"
+      },
+      {
+        "key": "night",
+        "labelJa": "夜",
+        "promptText": "at night",
+        "natural": "at night"
+      }
+    ]
+  },
+  "seasons": {
+    "label": "季節",
+    "choices": [
+      {
+        "key": "spring",
+        "labelJa": "春",
+        "promptText": "in spring",
+        "natural": "in spring"
+      },
+      {
+        "key": "summer",
+        "labelJa": "夏",
+        "promptText": "in summer",
+        "natural": "in summer"
+      },
+      {
+        "key": "autumn",
+        "labelJa": "秋",
+        "promptText": "in autumn",
+        "natural": "in autumn"
+      },
+      {
+        "key": "winter",
+        "labelJa": "冬",
+        "promptText": "in winter",
+        "natural": "in winter"
+      }
+    ]
+  },
+  "weather": {
+    "label": "天候",
+    "choices": [
+      {
+        "key": "clear",
+        "labelJa": "晴れ",
+        "promptText": "under clear skies",
+        "natural": "under clear skies"
+      },
+      {
+        "key": "cloudy",
+        "labelJa": "曇り",
+        "promptText": "under an overcast sky",
+        "natural": "under an overcast sky"
+      },
+      {
+        "key": "rain",
+        "labelJa": "雨",
+        "promptText": "in steady rain",
+        "natural": "in steady rain"
+      },
+      {
+        "key": "snow",
+        "labelJa": "雪",
+        "promptText": "in falling snow",
+        "natural": "in falling snow"
+      },
+      {
+        "key": "storm",
+        "labelJa": "嵐",
+        "promptText": "during a distant storm",
+        "natural": "during a distant storm"
+      }
+    ]
+  },
+  "primaryLights": {
+    "label": "照明",
+    "choices": [
+      {
+        "key": "natural",
+        "labelJa": "自然光",
+        "promptText": "natural light",
+        "natural": "natural light"
+      },
+      {
+        "key": "direct_sunlight",
+        "labelJa": "直射日光",
+        "promptText": "direct sunlight",
+        "natural": "direct sunlight"
+      },
+      {
+        "key": "moonlight",
+        "labelJa": "月明かり",
+        "promptText": "pale moonlight",
+        "natural": "pale moonlight"
+      },
+      {
+        "key": "neon",
+        "labelJa": "ネオン",
+        "promptText": "colored neon light",
+        "natural": "colored neon light"
+      },
+      {
+        "key": "candlelight",
+        "labelJa": "ろうそく",
+        "promptText": "warm candlelight",
+        "natural": "warm candlelight"
+      },
+      {
+        "key": "studio",
+        "labelJa": "スタジオ光",
+        "promptText": "clean studio lighting",
+        "natural": "clean studio lighting"
+      },
+      {
+        "key": "magic",
+        "labelJa": "魔法光",
+        "promptText": "ethereal magical light",
+        "natural": "ethereal magical light"
+      },
+      {
+        "key": "ambient_artificial",
+        "labelJa": "柔らかい人工光",
+        "promptText": "soft ambient artificial illumination",
+        "natural": "soft ambient artificial illumination"
+      },
+      {
+        "key": "fluorescent",
+        "labelJa": "蛍光灯",
+        "promptText": "flat fluorescent ceiling light",
+        "natural": "flat fluorescent ceiling light"
+      },
+      {
+        "key": "warm_indoor",
+        "labelJa": "暖かな室内灯",
+        "promptText": "warm indoor lamplight",
+        "natural": "warm indoor lamplight"
+      },
+      {
+        "key": "store_lighting",
+        "labelJa": "明るい店内照明",
+        "promptText": "bright, even store lighting",
+        "natural": "bright, even store lighting"
+      },
+      {
+        "key": "paper_lantern",
+        "labelJa": "行灯・提灯",
+        "promptText": "the soft glow of paper lanterns",
+        "natural": "the soft glow of paper lanterns"
+      },
+      {
+        "key": "underwater_sunlight",
+        "labelJa": "水面から差す光",
+        "promptText": "sunlight filtering down from the water surface",
+        "natural": "sunlight filtering down from the water surface"
+      },
+      {
+        "key": "bioluminescence",
+        "labelJa": "生物発光",
+        "promptText": "faint bioluminescent glow",
+        "natural": "faint bioluminescent glow"
+      },
+      {
+        "key": "torchlight",
+        "labelJa": "松明",
+        "promptText": "flickering torchlight",
+        "natural": "flickering torchlight"
+      },
+      {
+        "key": "stained_glass_light",
+        "labelJa": "ステンドグラスの光",
+        "promptText": "colored light streaming through stained glass",
+        "natural": "colored light streaming through stained glass"
+      },
+      {
+        "key": "flickering",
+        "labelJa": "明滅する照明",
+        "promptText": "flickering, unreliable lights",
+        "natural": "flickering, unreliable lights"
+      },
+      {
+        "key": "emergency_red",
+        "labelJa": "赤い非常灯",
+        "promptText": "red emergency lighting",
+        "natural": "red emergency lighting"
+      },
+      {
+        "key": "fire_glow",
+        "labelJa": "火災の光",
+        "promptText": "the orange glow of distant fires",
+        "natural": "the orange glow of distant fires"
+      },
+      {
+        "key": "hologram",
+        "labelJa": "ホログラム光",
+        "promptText": "cool holographic glow",
+        "natural": "cool holographic glow"
+      }
+    ]
+  },
+  "densities": {
+    "label": "描き込み量",
+    "choices": [
+      {
+        "key": "minimal",
+        "labelJa": "ミニマル",
+        "promptText": "minimal environmental detail",
+        "natural": "minimal environmental detail"
+      },
+      {
+        "key": "standard",
+        "labelJa": "標準",
+        "promptText": "balanced environmental detail",
+        "natural": "balanced environmental detail"
+      },
+      {
+        "key": "rich",
+        "labelJa": "豊か",
+        "promptText": "rich environmental detail",
+        "natural": "rich environmental detail"
+      },
+      {
+        "key": "intricate",
+        "labelJa": "緻密",
+        "promptText": "intricate environmental detail",
+        "natural": "intricate environmental detail"
+      }
+    ]
+  },
+  "environmentTypes": {
+    "label": "室内・屋外",
+    "choices": [
+      {
+        "key": "indoor",
+        "labelJa": "屋内",
+        "promptText": "interior",
+        "natural": "interior"
+      },
+      {
+        "key": "outdoor",
+        "labelJa": "屋外",
+        "promptText": "outdoor setting",
+        "natural": "outdoor setting"
+      },
+      {
+        "key": "semi_outdoor",
+        "labelJa": "半屋外",
+        "promptText": "sheltered open-air setting",
+        "natural": "sheltered open-air setting"
+      },
+      {
+        "key": "special",
+        "labelJa": "特殊空間",
+        "promptText": "otherworldly space",
+        "natural": "otherworldly space"
+      }
+    ]
+  },
+  "action": {
+    "label": "動作",
+    "choices": [
+      {
+        "key": "hand_on_neck",
+        "labelJa": "首の後ろに手を",
+        "promptText": "hand on own neck, looking away",
+        "minFrame": 1,
+        "groups": [
+          "standing"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "pointing",
+        "labelJa": "こちらを指差す",
+        "promptText": "pointing at viewer",
+        "minFrame": 1,
+        "groups": [
+          "standing"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "beckoning",
+        "labelJa": "手招き",
+        "promptText": "beckoning, looking at viewer",
+        "minFrame": 2,
+        "groups": [
+          "standing"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "looking_back",
+        "labelJa": "肩越しに振り返る",
+        "promptText": "looking back, looking at viewer over shoulder",
+        "minFrame": 1,
+        "groups": [
+          "standing"
+        ],
+        "worlds": []
+      },
+      {
+        "key": "throne_lounge",
+        "labelJa": "玉座で頬杖をつく",
+        "promptText": "sitting on throne, head rest, looking at viewer",
+        "minFrame": 3,
+        "groups": [
+          "sitting"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "seiza",
+        "labelJa": "正座",
+        "promptText": "seiza, hands on lap",
+        "minFrame": 4,
+        "groups": [
+          "sitting"
+        ],
+        "worlds": [
+          "japanese"
+        ]
+      },
+      {
+        "key": "floating",
+        "labelJa": "宙に浮かぶ",
+        "promptText": "floating, levitation",
+        "minFrame": 4,
+        "groups": [
+          "floating"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      },
+      {
+        "key": "casting_spell",
+        "labelJa": "魔法を放つ",
+        "promptText": "casting spell, glowing hand, magic circle",
+        "minFrame": 2,
+        "groups": [
+          "standing"
+        ],
+        "worlds": [
+          "western_fantasy"
+        ]
+      }
+    ]
+  }
+}

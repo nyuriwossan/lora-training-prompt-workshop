@@ -1,0 +1,137 @@
+[
+  {
+    "repository": "https://github.com/nyuriwossan/character-appearance-prompt-workshop",
+    "file": "data/basic-face.js",
+    "sha": "746696df8c44fe1845758f5e2d68d17a8f8afd05",
+    "counts": {
+      "genderPresentation": 5,
+      "ageImpression": 6,
+      "faceShape": 7
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/character-appearance-prompt-workshop",
+    "file": "data/eyes.js",
+    "sha": "746696df8c44fe1845758f5e2d68d17a8f8afd05",
+    "counts": {
+      "eyeShape": 7
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/character-appearance-prompt-workshop",
+    "file": "data/skin-body.js",
+    "sha": "746696df8c44fe1845758f5e2d68d17a8f8afd05",
+    "counts": {
+      "skinTone": 12
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/character-appearance-prompt-workshop",
+    "file": "data/hair.js",
+    "sha": "746696df8c44fe1845758f5e2d68d17a8f8afd05",
+    "counts": {
+      "hairLength": 8,
+      "bangs": 11,
+      "parting": 4,
+      "sideHair": 6,
+      "nape": 5,
+      "baseCut": 11,
+      "arrangement": 4,
+      "hairTexture": 10,
+      "hairColor": 30
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/garments.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "outfit": 96
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/outfit-prompt-workshop",
+    "file": "data/presets.js",
+    "sha": "282a3ad5f594cb874119eb68c128734754792c4f",
+    "counts": {
+      "outfit": 28
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/pose-composition-workshop",
+    "file": "data/camera.js",
+    "sha": "5cd105333444d0a85d59d23dcf815d5c3d992f44",
+    "counts": {
+      "distance": 8,
+      "angle": 6
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/pose-composition-workshop",
+    "file": "data/composition.js",
+    "sha": "5cd105333444d0a85d59d23dcf815d5c3d992f44",
+    "counts": {
+      "placement": 5
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/pose-composition-workshop",
+    "file": "data/head-gaze.js",
+    "sha": "5cd105333444d0a85d59d23dcf815d5c3d992f44",
+    "counts": {
+      "gaze": 6
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/pose-composition-workshop",
+    "file": "data/postures.js",
+    "sha": "5cd105333444d0a85d59d23dcf815d5c3d992f44",
+    "counts": {
+      "posture": 9
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/character-scene-prompt-workshop",
+    "file": "dist/scene-options.mjs",
+    "sha": "09b3ce66812702f5498772f431d51d38cbeffd03",
+    "counts": {
+      "background": 120,
+      "expression": 39
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/background-prompt-workshop",
+    "file": "app/lib/background-data.ts",
+    "sha": "14257664e79bf8082044ffc0efaf43da09beafa6",
+    "counts": {
+      "background": 6,
+      "times": 6,
+      "seasons": 4,
+      "weather": 5,
+      "primaryLights": 20,
+      "densities": 4,
+      "environmentTypes": 4
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  },
+  {
+    "repository": "https://github.com/nyuriwossan/bishounen-prompt-gacha",
+    "file": "src/data/pose.ts",
+    "sha": "0f1494bbe60f6088b4951280dbb742e1086c031a",
+    "counts": {
+      "action": 8
+    },
+    "license": "リポジトリ直下にLICENSEなし。制作者指定の辞書。"
+  }
+]
